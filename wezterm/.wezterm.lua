@@ -56,7 +56,7 @@ config.colors                                      = {
 -- font -----------------------------------------------------------------------
 
 config.font                                        = wezterm.font 'Maple Mono NF'
-config.font_size                                   = 17
+config.font_size                                   = 18
 
 -- keybindings ----------------------------------------------------------------
 
