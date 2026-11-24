@@ -15,15 +15,21 @@ M.colors        = {
 }
 
 local overrides = {
-    cTodo              = { fg = M.colors.bg_2_b, bg = M.colors.code_3, bold = true },
-    dTodo              = { fg = M.colors.bg_2_b, bg = M.colors.code_3, bold = true },
-    csTodo             = { fg = M.colors.bg_2_b, bg = M.colors.code_3, bold = true },
+    Todo               = { fg = M.colors.bg_2_b, bg = M.colors.code_3, bold = true },
+    cTodo              = { link = "Todo" },
+    dTodo              = { link = "Todo" },
+    csTodo             = { link = "Todo" },
+    RenderMarkdownTodo = { link = "Todo" },
 
-    EndOfBuffer        = { link = "Comment" },
     Normal             = { ctermbg = "none", bg = "none" },
     NormalNC           = { ctermbg = "none", bg = "none" },
     StatusLineHidden   = { fg = "#908CAA" },
     CursorLine         = { bg = "#1F1D2E" },
+
+    CursorLineNumber   = { fg = "#E0DEF4", bg = "#1F1D2E" },
+    SignColumn         = { link = "CursorLine" },
+    FoldColumn         = { link = "CursorLine" },
+    LineNr             = { fg = "#6E6A86", bg = "#1F1D2E" },
 
     TelescopeSelection = { link = "PmenuSel" },
     TelescopeNormal    = { link = "PmenuBorder" },
