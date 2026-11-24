@@ -73,6 +73,7 @@ jump() {
     local entries=(
         $'downloads\t'"$HOME/Downloads"
         $'hkr\t'"$HOME/Desktop/HKR"
+        $'ghostty\t'"$HOME/Library/Application Support/com.mitchellh.ghostty/config"
         $'librewolf\t'"$HOME/Library/Application Support/librewolf/Profiles/y18dfiqj.default-default/chrome"
         $'desktop\t'"$HOME/Desktop"
         $'dotfiles\t'"$HOME/dotfiles"
