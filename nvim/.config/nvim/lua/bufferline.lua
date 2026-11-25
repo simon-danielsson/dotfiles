@@ -18,10 +18,6 @@ local function get_tabline()
         end
     end
 
-    if #items <= 1 then
-        return ""
-    end
-
     return table.concat(items, "") .. "%#TabLineFill#"
 end
 
