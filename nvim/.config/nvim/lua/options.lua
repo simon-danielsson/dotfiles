@@ -44,7 +44,7 @@ function M.setup()
     -- cursor & statusline
     opt.mouse       = "a"
     opt.cursorline  = true
-    o.showmode      = true; o.laststatus = 3
+    o.showmode      = true
     opt.guicursor   = "n-v-c:block-blinkwait700-blinkoff400-blinkon250" ..
         ",i:ver25-blinkwait700-blinkoff400-blinkon250,r:hor20"
 

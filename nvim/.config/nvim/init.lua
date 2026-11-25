@@ -1,11 +1,10 @@
 require('options').setup()
 require('keymaps').setup()
 require('theme').setup()
-
-vim.o.laststatus = 0
+require('statusline').setup()
 
 require('autocommands').setup()
 require('lsp').setup()
 require('terminal').setup()
-require('modules').setup()
+require('bufferline').setup()
 require('plugins')

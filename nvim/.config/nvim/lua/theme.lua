@@ -23,10 +23,12 @@ local overrides = {
 
     Normal             = { ctermbg = "none", bg = "none" },
     NormalNC           = { ctermbg = "none", bg = "none" },
-    StatusLineHidden   = { fg = "#908CAA" },
+    StatusLineHidden   = { link = "Comment" },
+    StatusLine         = { link = "Comment" },
+    StatusLineNC       = { link = "Comment" },
     CursorLine         = { bg = "#1F1D2E" },
 
-    CursorLineNumber   = { fg = "#E0DEF4", bg = "#1F1D2E" },
+    CursorLineNr       = { fg = "#E0DEF4", bg = "#1F1D2E", bold = true },
     SignColumn         = { link = "CursorLine" },
     FoldColumn         = { link = "CursorLine" },
     LineNr             = { fg = "#6E6A86", bg = "#1F1D2E" },
