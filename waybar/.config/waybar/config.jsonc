@@ -1,0 +1,46 @@
+{
+    "layer": "top",
+    // "spacing": 4,
+    "padding-left": 10,
+    "modules-left": ["sway/workspaces", "sway/mode"],
+    "modules-center": ["sway/window"],
+    "modules-right": [
+        "cpu",
+        "memory",
+        "disk",
+        "pulseaudio",
+        "clock",
+        "custom/protonvpn",
+    ],
+    "sway/window": {
+        "max-length": 50
+    },
+    "custom/protonvpn": {
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/protonvpn.sh",
+        "interval": 3,
+        "on-click": "~/.config/waybar/scripts/protonvpn.sh toggle",
+        "tooltip": true
+    },
+    "cpu": {
+        "format": " {usage}%",
+    },
+
+    "memory": {
+        "format": " {percentage}%",
+    },
+
+    "pulseaudio": {
+        "format": "󰓃 {volume}%",
+        "on-click": "GTK_THEME=Adwaita-dark pavucontrol"
+    },
+
+    "disk": {
+        "format": "  {free}"
+    },
+
+    "clock": {
+        "format": "{:%A %F %H:%M}"
+    }
+}
