@@ -8,10 +8,6 @@
       "rev": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a",
       "src": "https://github.com/folke/flash.nvim.git"
     },
-    "godotdev.nvim": {
-      "rev": "ccac07c5b18ccbe0c3f90d06129cd17f08e4ac04",
-      "src": "git@github.com:Mathijs-Bakker/godotdev.nvim.git"
-    },
     "indent-blankline.nvim": {
       "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim.git"

@@ -4,9 +4,6 @@ local cmd     = vim.cmd
 local autocmd = vim.api.nvim_create_autocmd
 
 function M.setup()
-    vim.pack.add({
-        "git@github.com:Mathijs-Bakker/godotdev.nvim.git"
-    })
 
     autocmd("FileType", {
         pattern = { "markdown", "text" },
@@ -60,97 +57,6 @@ function M.setup()
         end,
     })
 
-    vim.api.nvim_create_autocmd("FileType", {
-        pattern = "gdscript",
-        callback = function(args)
-            require("godotdev").setup({
-                editor_host = "127.0.0.1",        -- Godot editor host
-                editor_port = 6005,               -- Godot LSP port
-                debug_port = 6006,                -- Godot debugger port
-                godot_path = "godot",             -- executable used by :GodotRun* and health checks
-                csharp = false,                   -- Enable C# Installation Support
-                autostart_editor_server = false,  -- opt-in: start a Neovim server automatically on setup
-                formatter = "gdscript-formatter", -- "gdscript-formatter" | "gdformat" | false
-                formatter_cmd = nil,              -- string or argv list; default gdscript-formatter adds "--reorder-code"
-                inline_hints = {
-                    enabled = true,               -- enable Neovim inlay hints when the attached server supports them
-                },
-                run = {
-                    console = {
-                        enabled = false,         -- capture :GodotRun* output in Neovim; these runs are no longer detached
-                        renderer = "buffer",     -- "buffer" | "float"
-                        buffer = {
-                            position = "bottom", -- "right" | "bottom" | "current"
-                            size = 0.3,
-                        },
-                        float = {
-                            width = 0.8,
-                            height = 0.25,
-                            border = "rounded",
-                        },
-                    },
-                },
-
-                scene_tree = {
-                    buffer = {
-                        position = "left", -- "left" | "right"
-                        size = 0.35,
-                    },
-                    icons = "nerdfont", -- "nerdfont" | "ascii" | false | { generic = "...", script_suffix = "...", types = { Node2D = "..." } }
-                    icon_colors = {
-                        generic = { fg = "white" },
-                        groups = {
-                            White = { fg = "white" },
-                            Grey = { fg = "grey" },
-                            Blue = { fg = "blue" },
-                            Red = { fg = "red" },
-                            Green = { fg = "green" },
-                            Purple = { fg = "magenta" },
-                            Yellow = { fg = "gold" },
-                        },
-                    },
-                },
-
-                editor_server = {
-                    address = nil, -- nil uses the current server or the platform default
-                    remove_stale_socket = true,
-                },
-
-                treesitter = {
-                    auto_setup = true, -- convenience default; disable if you manage nvim-treesitter yourself
-                    ensure_installed = { "gdscript" },
-                },
-
-                docs = {
-                    renderer = "float",                  -- default: open docs in a floating window
-                    fallback_renderer = "browser",       -- nil | "browser" | "buffer"; browser is the only fetch-recovery fallback
-                    missing_symbol_feedback = "message", -- "message" | "notify"
-                    version = "stable",                  -- e.g. "stable", "latest", "4.5"
-                    language = "en",
-                    source_ref = "master",               -- godot-docs git ref used for floating docs
-                    source_base_url = nil,               -- optional override for raw docs source
-                    timeout_ms = 10000,
-                    cache = {
-                        enabled = true,
-                        max_entries = 64,
-                    },
-                    float = {
-                        width = 0.8,
-                        height = 0.8,
-                        border = "none",
-                    },
-                    buffer = {
-                        position = "right", -- "right" | "bottom" | "current"
-                        size = 0.4,
-                    },
-                },
-            })
-
-            vim.bo[args.buf].commentstring = "# %s"
-            pcall(vim.treesitter.start, args.buf, "python")
-        end,
-    })
-
     -- general setup ----------------------------------------------------------
 
     local lsp_servers = {
@@ -187,7 +93,7 @@ function M.setup()
         d = {
             cmd = { 'serve-d' },
             filetypes = { 'd' },
-            root_markers = { 'dub.json', 'dub.sdl', '.git' },
+            root_markers = {'.gitignore', 'dub.json', 'dub.sdl', '.git' },
             settings = {
                 dfmt = {
                     alignSwitchStatements = true,
@@ -198,10 +104,11 @@ function M.setup()
 
         roslyn = {
             cmd = {
-                vim.fn.expand("~/.dotnet/tools/roslyn-language-server"),
-                "--stdio",
-                "--autoLoadProjects",
-                "--logLevel=Information",
+                "omnisharp",
+                "-lsp"
+                -- "--stdio",
+                -- "--autoLoadProjects",
+                -- "--logLevel=Information",
             },
 
             filetypes = {
@@ -228,12 +135,6 @@ function M.setup()
                     dotnet_enable_inlay_hints_for_types = true,
                 },
             },
-        },
-
-        c3lsp = {
-            cmd = { 'c3lsp' },
-            root_markers = { ".git", "project.json" },
-            filetypes = { "c3", "c3i" },
         },
 
         gopls = {
@@ -302,21 +203,9 @@ function M.setup()
             },
         },
 
-        gdscript = {
-            cmd = {
-                'nc',
-                '127.0.0.1',
-                '6005',
-            },
-            filetypes = { 'gd', 'gdscript' },
-            root_markers = {
-                'project.godot',
-            },
-        },
-
         clangd = {
             cmd = {
-                '/opt/homebrew/opt/llvm/bin/clangd',
+                'clangd',
                 '--background-index',
                 '--enable-config',
                 '--clang-tidy',
