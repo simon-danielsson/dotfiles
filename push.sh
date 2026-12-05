@@ -3,4 +3,4 @@
 git add --all
 git commit -m "update"
 git push
-git push git@mygit:/home/git/dotfiles.git
+git push git@github.com:simon-danielsson/dotfiles.git
