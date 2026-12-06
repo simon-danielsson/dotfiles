@@ -5,6 +5,8 @@
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["sway/window"],
     "modules-right": [
+        "custom/gsr-record",
+        "custom/gsr-pause",
         "cpu",
         "memory",
         "disk",
@@ -12,9 +14,28 @@
         "clock",
         "custom/protonvpn",
     ],
+
     "sway/window": {
         "max-length": 50
     },
+
+    "custom/gsr-record": {
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/gsr.sh status-record",
+        "on-click": "~/.config/waybar/scripts/gsr.sh toggle-record",
+        "signal": 8,
+        "interval": 3600
+    },
+    "custom/gsr-pause": {
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/gsr.sh status-pause",
+        "on-click": "~/.config/waybar/scripts/gsr.sh toggle-pause",
+        "signal": 8,
+        "interval": 3600
+    },
+
     "custom/protonvpn": {
         "format": "{}",
         "return-type": "json",

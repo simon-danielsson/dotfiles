@@ -72,47 +72,40 @@ ss() {
 jump() {
     local entries=(
         $'downloads\t'"$HOME/Downloads"
-        $'hkr\t'"$HOME/Desktop/HKR"
-        $'ghostty\t'"$HOME/Library/Application Support/com.mitchellh.ghostty/config"
-        $'librewolf\t'"$HOME/Library/Application Support/librewolf/Profiles/y18dfiqj.default-default/chrome"
-        $'desktop\t'"$HOME/Desktop"
         $'dotfiles\t'"$HOME/dotfiles"
         $'config\t'"$HOME/.config"
         $'notes\t'"$HOME/notes"
-        $'qemu VMs\t'"$HOME/dev/qemu-vm"
-        $'socker\t'"$HOME/dev/socker"
         $'nvim config\t'"$HOME/dotfiles/nvim/.config/nvim"
-        $'website\t'"$HOME/dev/rust/website_2027"
         $'development\t'"$HOME/dev"
-        $'emacs config\t'"$HOME/dotfiles/emacs"
-      )
+        $'applications\t'"$HOME/.local/share/applications"
+    )
 
-  local selected label target
+    local selected label target
 
-  selected="$(
-    printf '%s\n' "${entries[@]}" \
-      | fzf --prompt=" " \
+    selected="$(
+        printf '%s\n' "${entries[@]}" \
+            | fzf --prompt=" " \
             --height=40% \
             --reverse \
             --border \
             --delimiter=$'\t' \
             --with-nth=1
-  )" || return
+        )" || return
 
-  label="${selected%%$'\t'*}"
-  target="${selected#*$'\t'}"
+        label="${selected%%$'\t'*}"
+        target="${selected#*$'\t'}"
 
-  # expand ~
-  eval "target=\"$target\""
+        # expand ~
+        eval "target=\"$target\""
 
-  if [[ -d "$target" ]]; then
-    cd "$target" || return
-  elif [[ -f "$target" ]]; then
-    nvim "$target"
-  else
-    printf 'Not found: %s\n' "$target" >&2
-    return 1
-  fi
+        if [[ -d "$target" ]]; then
+            cd "$target" || return
+        elif [[ -f "$target" ]]; then
+            nvim "$target"
+        else
+            printf 'Not found: %s\n' "$target" >&2
+            return 1
+        fi
 }
 
 "$@"

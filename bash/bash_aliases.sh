@@ -1,5 +1,19 @@
 
 alias newp="~/dev/bash/newp/newp"
+alias cam="~/dotfiles/scripts/camera.sh"
+alias open="xdg-open"
+
+unzip() {
+    if [[ "$1" == *".tar.gz" ]]; then
+        tar -xf "$1"
+    elif [[ "$1" == *".tar.zst" ]]; then
+        tar --zstd -xvf "$1"
+    elif [[ "$1" == *".tgz" ]]; then
+        tar -xf "$1"
+    elif [[ "$1" == *".zip" ]]; then
+        command unzip "$1"
+    fi
+}
 
 prj() {
     cp $HOME/.prj.storage $HOME/notes

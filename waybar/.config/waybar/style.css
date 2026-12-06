@@ -90,6 +90,19 @@ window#waybar {
     color: @fg;
 }
 
+#custom-gsr-record,
+#custom-gsr-pause {
+    padding: 0 10px;
+    color: @rp_subtle;
+}
+
+#custom-gsr-record.gsr-active {
+    color: red;
+}
+#custom-gsr-pause.gsr-paused {
+    color: blue;
+}
+
 #workspaces button {
     padding: 0 0px;
     transition: none;

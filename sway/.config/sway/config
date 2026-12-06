@@ -172,6 +172,9 @@ bindsym Print exec grim
 
 # special exceptions to tiling ------------------------------------------------
 
+for_window [app_id="mpv"] floating enable, border normal 2
+for_window [class="melodyne.exe"] floating enable, border normal 2
+
 # REAPER: float sub-windows, keep main project window tiled
 for_window [class="REAPER"] floating enable, border normal 2
 for_window [class="REAPER" title="- REAPER v[0-9]"] floating disable, border pixel 2

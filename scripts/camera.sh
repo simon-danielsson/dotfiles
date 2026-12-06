@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
 
-ffplay -f avfoundation -fflags nobuffer -flags low_delay -framerate 30 -i "0" -window_title cam &>/dev/null &
+set -x
 
+v4l2-ctl -d /dev/video0 -c auto_exposure=1
+v4l2-ctl -d /dev/video0 -c exposure_time_absolute=100
+
+mpv --profile=low-latency --untimed av://v4l2:/dev/video0 &>/dev/null &

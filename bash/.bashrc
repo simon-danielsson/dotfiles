@@ -11,6 +11,8 @@ export PATH="$HOME/.local/bin:$PATH"
 
 export PATH="$HOME/.dotnet:$PATH"
 
+export WINEFSYNC=1
+
 export EDITOR="nvim"
 
 # If not running interactively, don't do anything
