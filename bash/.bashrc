@@ -3,7 +3,7 @@ if [ -f /usr/share/bash-completion/bash_completion ]; then
 fi
 
 source ~/dotfiles/scripts/file_pickers.sh
-source ~/bash_aliases.sh
+source ~/.bash_aliases.sh
 
 export LESS='--mouse --wheel-lines=1'
 
