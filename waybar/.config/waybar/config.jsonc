@@ -7,17 +7,29 @@
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["sway/window"],
     "modules-right": [
-        "custom/gsr-record",
-        "custom/gsr-pause",
-        "cpu",
-        "memory",
-        "disk",
-        "pulseaudio",
+        "group/record",
+        "group/sys",
+        // "pulseaudio",
         "custom/weather",
         "clock",
         "custom/protonvpn",
     ],
 
+    "group/record": {
+        "orientation": "horizontal",        // or "horizontal" / "vertical"
+        "modules": [
+            "custom/gsr-record",
+            "custom/gsr-pause",
+        ]
+    },
+
+    "group/sys": {
+        "orientation": "horizontal",        // or "horizontal" / "vertical"
+        "modules": [
+            // "cpu", "memory",
+            "disk",
+        ]
+    },
     "custom/weather": {
         "format": "{}",
         "return-type": "json",
@@ -55,6 +67,7 @@
         "on-click": "~/.config/waybar/scripts/protonvpn.sh toggle",
         "tooltip": true
     },
+
     "cpu": {
         "format": " {usage}%",
     },

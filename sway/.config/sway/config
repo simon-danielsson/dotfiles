@@ -20,6 +20,7 @@ set $menu pgrep wofi >/dev/null 2>&1 && killall wofi || wofi --show drun
 input type:touchpad {
     natural_scroll disabled
 }
+
 input type:keyboard {
     xkb_layout "se"
 }
@@ -225,6 +226,8 @@ client.urgent           $love     $love     $base     $love      $love
 # output * bg ~/Pictures/Wallpapers/gruvbox_image40.png fill
 # output * bg ~/Pictures/Wallpapers/1168619.png fill
 output * bg ~/Pictures/Wallpapers/a_mountain_range_with_snow_on_top.jpeg fill
+# output * bg ~/Pictures/Wallpapers/ink_wave.png fill
+# output * bg ~/Pictures/Wallpapers/oled-mountains.jpg fill
 
 bar {
     swaybar_command waybar

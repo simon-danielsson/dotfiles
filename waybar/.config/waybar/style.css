@@ -26,7 +26,7 @@
 * {
     font-family: MapleMono NF, monospace;
     font-size: 14px;
-    border-radius: 0px;
+    border-radius: 999px;
 }
 
 window#waybar {
@@ -48,6 +48,23 @@ window#waybar {
 .modules-right > widget:last-child > #workspaces {
     margin-right: 0;
 }
+#record,
+#sys {
+    background-color: @bg;
+    color: @rp_subtle;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+#clock,
+#custom-weather,
+#pulseaudio {
+    background-color: @bg;
+    color: @rp_subtle;
+    padding: 0 10px 0 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
 
 .modules-center {
     color: @rp_subtle;
@@ -57,7 +74,6 @@ window#waybar {
 #temperature,
 #backlight,
 #network,
-#wireplumber,
 #custom-media,
 #tray,
 #mode,
@@ -69,18 +85,17 @@ window#waybar {
     color: @fg;
 }
 
-#clock,
 #cpu,
 #memory,
-#disk,
-#custom-weather,
-#pulseaudio {
+#disk
+{
     padding: 0 10px;
     color: @rp_subtle;
 }
 
 #custom-protonvpn {
-    padding: 0 15px;
+    padding: 0 11px 0 8px;
+    background-color: @bg;
 }
 
 #custom-protonvpn.connected {
@@ -113,16 +128,16 @@ window#waybar {
 #workspaces button {
     padding: 0 0px;
     transition: none;
-    color: @fg;
-    border-radius: 999px;
 }
 
-#workspaces {
+#workspaces>* {
     padding-left: 0px;
+    color: @rp_muted;
 }
 
 #workspaces button.focused, #workspaces button.active {
-    background-color: @rp_muted;
+    background-color: @bg;
+    color: @fg;
 }
 
 #workspaces button.urgent {
