@@ -1,6 +1,7 @@
 
 alias newp="~/dev/bash/newp/newp"
 alias cam="~/dotfiles/scripts/camera.sh"
+alias img="~/dotfiles/scripts/img.sh"
 alias open="xdg-open"
 
 unzip() {

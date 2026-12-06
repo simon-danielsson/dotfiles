@@ -1,7 +1,9 @@
 {
     "layer": "top",
-    // "spacing": 4,
-    "padding-left": 10,
+    "reload_style_on_change": true,
+    "margin-top": 10,
+    "margin-left": 10,
+    "margin-right": 10,
     "modules-left": ["sway/workspaces", "sway/mode"],
     "modules-center": ["sway/window"],
     "modules-right": [
@@ -11,9 +13,18 @@
         "memory",
         "disk",
         "pulseaudio",
+        "custom/weather",
         "clock",
         "custom/protonvpn",
     ],
+
+    "custom/weather": {
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/weather.sh Örebro+Sweden",
+        "tooltip": true,
+        "interval": 3600
+    },
 
     "sway/window": {
         "max-length": 50

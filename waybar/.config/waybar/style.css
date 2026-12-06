@@ -26,10 +26,11 @@
 * {
     font-family: MapleMono NF, monospace;
     font-size: 14px;
+    border-radius: 0px;
 }
 
 window#waybar {
-    background-color:  @bg;
+    background-color:  transparent;
     color: @fg;
 }
 
@@ -46,6 +47,10 @@ window#waybar {
 /* If workspaces is the rightmost module, omit right margin */
 .modules-right > widget:last-child > #workspaces {
     margin-right: 0;
+}
+
+.modules-center {
+    color: @rp_subtle;
 }
 
 #battery,
@@ -68,6 +73,7 @@ window#waybar {
 #cpu,
 #memory,
 #disk,
+#custom-weather,
 #pulseaudio {
     padding: 0 10px;
     color: @rp_subtle;
@@ -99,6 +105,7 @@ window#waybar {
 #custom-gsr-record.gsr-active {
     color: red;
 }
+
 #custom-gsr-pause.gsr-paused {
     color: blue;
 }
@@ -107,15 +114,11 @@ window#waybar {
     padding: 0 0px;
     transition: none;
     color: @fg;
-    border-radius: 0;
+    border-radius: 999px;
 }
 
 #workspaces {
-    padding-left: 10px;
-}
-
-.modules-center {
-    color: @rp_subtle;
+    padding-left: 0px;
 }
 
 #workspaces button.focused, #workspaces button.active {

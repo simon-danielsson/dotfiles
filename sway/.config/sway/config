@@ -179,6 +179,16 @@ for_window [class="melodyne.exe"] floating enable, border normal 2
 for_window [class="REAPER"] floating enable, border normal 2
 for_window [class="REAPER" title="- REAPER v[0-9]"] floating disable, border pixel 2
 
+# style: specific to swayfx ---------------------------------------------------
+
+corner_radius 12
+blur enable
+blur_xray disable
+shadows disable
+shadow_blur_radius 8
+shadow_offset 0 5
+layer_effects "wofi" "corner_radius 12"
+
 # style -----------------------------------------------------------------------
 
 # none — no border, no title bar
@@ -211,7 +221,10 @@ client.unfocused        $base     $base     $text     $rose      $base
 client.focused_inactive $surface  $surface  $text     $surface   $surface
 client.focused          $overlay  $overlay  $text     $muted     $muted
 client.urgent           $love     $love     $base     $love      $love
-output * bg ~/wallpapers/gruvbox_image40.png fill
+
+# output * bg ~/Pictures/Wallpapers/gruvbox_image40.png fill
+# output * bg ~/Pictures/Wallpapers/1168619.png fill
+output * bg ~/Pictures/Wallpapers/a_mountain_range_with_snow_on_top.jpeg fill
 
 bar {
     swaybar_command waybar
