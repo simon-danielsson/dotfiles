@@ -14,6 +14,9 @@ set $term alacritty
 exec swaync
 bindsym $mod+Alt+n exec swaync-client -t -sw
 
+# take a screenshot with grim
+bindsym Print exec ~/dotfiles/scripts/screenshot.sh
+
 # application launcher
 set $menu pgrep wofi >/dev/null 2>&1 && killall wofi || wofi --show drun
 
@@ -167,9 +170,6 @@ bindsym --locked XF86AudioStop exec playerctl stop
 # Special keys to adjust brightness via brightnessctl
 bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
 bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
-
-# Special key to take a screenshot with grim
-bindsym Print exec grim
 
 # special exceptions to tiling ------------------------------------------------
 
