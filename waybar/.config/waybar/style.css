@@ -48,10 +48,25 @@ window#waybar {
 .modules-right > widget:last-child > #workspaces {
     margin-right: 0;
 }
+
 #record,
 #sys {
     background-color: @bg;
     color: @rp_subtle;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+#custom-gelly {
+    /* color: #cdd6f4; */
+    /* background: rgba(49, 50, 68, 0.75); */
+    /* padding: 0 10px; */
+    /* margin: 4px 6px; */
+    /* border-radius: 8px; */
+    /* font-size: 13px; */
+    background-color: @bg;
+    color: @rp_subtle;
+    padding: 0 10px 0 10px;
     margin-left: 5px;
     margin-right: 5px;
 }
@@ -64,10 +79,6 @@ window#waybar {
     padding: 0 10px 0 10px;
     margin-left: 5px;
     margin-right: 5px;
-}
-
-.modules-center {
-    color: @rp_subtle;
 }
 
 #battery,
@@ -132,7 +143,7 @@ window#waybar {
 
 #workspaces>* {
     padding-left: 0px;
-    color: @rp_muted;
+    color: @rp_subtle;
 }
 
 #workspaces button.focused, #workspaces button.active {
@@ -144,3 +155,6 @@ window#waybar {
     background-color: @rp_foam;
 }
 
+#window {
+    color: @rp_subtle;
+}

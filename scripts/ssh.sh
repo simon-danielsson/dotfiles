@@ -5,9 +5,9 @@ set -euo pipefail
 SSH_CONFIG="${SSH_CONFIG:-$HOME/.ssh/config}"
 
 hosts=$(grep -E "^Host " "$SSH_CONFIG" | \
-        awk '{print $2}' | \
-        grep -v '^\*$' | \
-        sort -u)
+    awk '{print $2}' | \
+    grep -v '^\*$' | \
+    sort -u)
 
 selected_host=$(echo "$hosts" | fzf \
     --prompt="SSH  " \

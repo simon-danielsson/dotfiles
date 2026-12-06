@@ -11,4 +11,6 @@ OUT="${DIR}${NAME}.png"
 
 grim $OUT
 
+notify-send -a "Screenshot" -i camera "New screenshot!" "$OUT"
+
 

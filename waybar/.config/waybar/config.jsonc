@@ -4,16 +4,27 @@
     "margin-top": 10,
     "margin-left": 10,
     "margin-right": 10,
-    "modules-left": ["sway/workspaces", "sway/mode"],
-    "modules-center": ["sway/window"],
+    "modules-left": ["sway/workspaces", "sway/mode", "sway/window"],
+    "modules-center": [],
     "modules-right": [
         "group/record",
         "group/sys",
-        // "pulseaudio",
-        "custom/weather",
+        "custom/gelly",
+        // "custom/weather",
         "clock",
         "custom/protonvpn",
     ],
+
+    "custom/gelly": {
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/gelly.sh",
+        "interval": 1,
+        "max-length": 40,
+        "on-click": "gelly -t",
+        "on-scroll-up": "gelly -p",
+        "on-scroll-down": "gelly -n"
+    },
 
     "group/record": {
         "orientation": "horizontal",        // or "horizontal" / "vertical"
@@ -39,7 +50,7 @@
     },
 
     "sway/window": {
-        "max-length": 50
+        "max-length": 120
     },
 
     "custom/gsr-record": {
