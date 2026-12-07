@@ -4,6 +4,9 @@ local cmd     = vim.cmd
 local autocmd = vim.api.nvim_create_autocmd
 
 function M.setup()
+    vim.pack.add({
+        "https://github.com/seblyng/roslyn.nvim.git",
+    })
 
     autocmd("FileType", {
         pattern = { "markdown", "text" },
@@ -104,9 +107,8 @@ function M.setup()
 
         roslyn = {
             cmd = {
-                "omnisharp",
-                "-lsp"
-                -- "--stdio",
+                "/home/simon/.dotnet/tools/roslyn-language-server",
+                "--stdio"
                 -- "--autoLoadProjects",
                 -- "--logLevel=Information",
             },
