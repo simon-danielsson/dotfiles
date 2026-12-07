@@ -7,13 +7,21 @@
     "modules-left": ["sway/workspaces", "sway/mode", "sway/window"],
     "modules-center": [],
     "modules-right": [
-        "group/record",
+        "custom/obs",
         "group/sys",
         "custom/gelly",
-        // "custom/weather",
         "clock",
         "custom/protonvpn",
     ],
+
+    "custom/obs": {
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/obs.sh",
+        "interval": 1,
+        "on-click": "~/.config/waybar/scripts/obs.sh toggle-record",
+        "on-click-right": "~/.config/waybar/scripts/obs.sh toggle-scene",
+    },
 
     "custom/gelly": {
         "format": "{}",
@@ -26,14 +34,6 @@
         "on-scroll-down": "gelly -n"
     },
 
-    "group/record": {
-        "orientation": "horizontal",        // or "horizontal" / "vertical"
-        "modules": [
-            "custom/gsr-record",
-            "custom/gsr-pause",
-        ]
-    },
-
     "group/sys": {
         "orientation": "horizontal",        // or "horizontal" / "vertical"
         "modules": [
@@ -41,33 +41,9 @@
             "disk",
         ]
     },
-    "custom/weather": {
-        "format": "{}",
-        "return-type": "json",
-        "exec": "~/.config/waybar/scripts/weather.sh Örebro+Sweden",
-        "tooltip": true,
-        "interval": 3600
-    },
 
     "sway/window": {
         "max-length": 120
-    },
-
-    "custom/gsr-record": {
-        "format": "{}",
-        "return-type": "json",
-        "exec": "~/.config/waybar/scripts/gsr.sh status-record",
-        "on-click": "~/.config/waybar/scripts/gsr.sh toggle-record",
-        "signal": 8,
-        "interval": 3600
-    },
-    "custom/gsr-pause": {
-        "format": "{}",
-        "return-type": "json",
-        "exec": "~/.config/waybar/scripts/gsr.sh status-pause",
-        "on-click": "~/.config/waybar/scripts/gsr.sh toggle-pause",
-        "signal": 8,
-        "interval": 3600
     },
 
     "custom/protonvpn": {
