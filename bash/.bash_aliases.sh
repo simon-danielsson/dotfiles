@@ -77,7 +77,7 @@ alias eixt="exit"
 alias exi="exit"
 alias xti="exit"
 
-alias ff="clear && fastfetch --config neofetch"
+alias ff="clear && fastfetch"
 
 # ls defaults
 alias ta='exa --color=never --icons'

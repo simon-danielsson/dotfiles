@@ -176,6 +176,7 @@ bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 for_window [app_id="mpv"] floating enable, border normal 2
 for_window [app_id="zenity"] floating enable, border normal 2
 for_window [class="melodyne.exe"] floating enable, border normal 2
+for_window [class="Godot"] floating enable, border normal 2
 
 # REAPER: float sub-windows, keep main project window tiled
 for_window [class="REAPER"] floating enable, border normal 2
@@ -227,6 +228,8 @@ client.urgent           $love     $love     $base     $love      $love
 # output * bg ~/Pictures/Wallpapers/gruvbox_image40.png fill
 # output * bg ~/Pictures/Wallpapers/1168619.png fill
 output * bg ~/Pictures/Wallpapers/a_mountain_range_with_snow_on_top.jpeg fill
+# output * bg ~/Pictures/Wallpapers/pasutar-night-landscape-10290591.jpg fill
+
 # output * bg ~/Pictures/Wallpapers/ink_wave.png fill
 # output * bg ~/Pictures/Wallpapers/oled-mountains.jpg fill
 
