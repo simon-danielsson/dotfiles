@@ -4,6 +4,7 @@ require('theme').setup()
 require('statusline').setup()
 
 require('autocommands').setup()
+require('godot').setup()
 require('lsp').setup()
 require('terminal').setup()
 require('bufferline').setup()

@@ -4,6 +4,7 @@ local cmd     = vim.cmd
 local autocmd = vim.api.nvim_create_autocmd
 
 function M.setup()
+
     vim.pack.add({
         "https://github.com/seblyng/roslyn.nvim.git",
     })
@@ -318,10 +319,10 @@ function M.setup()
             elseif ft == "bash" then
                 cmd("normal! gg=G")
             elseif ft == "python" then
+                cmd("normal! gg=G")
                 cmd("silent! %!black --fast -q -")
                 cmd([[silent! %s/\s\+$//e]]); cmd([[silent! %s/\(\n\)\{3,}/\r\r/e]])
                 vim.api.nvim_win_set_cursor(0, pos)
-                cmd("normal! gg=G")
             elseif ft == "odin" then
                 cmd("normal! gg=G")
             elseif not has_lsp then

@@ -73,6 +73,7 @@ jump() {
     local entries=(
         $'downloads\t'"$HOME/Downloads"
         $'dotfiles\t'"$HOME/dotfiles"
+        $'godot\t'"$HOME/dev/godot"
         $'config\t'"$HOME/.config"
         $'notes\t'"$HOME/notes"
         $'nvim config\t'"$HOME/dotfiles/nvim/.config/nvim"

@@ -8,10 +8,10 @@
     "modules-center": [],
     "modules-right": [
         "custom/obs",
-        "group/sys",
         "custom/gelly",
-        "clock",
-        "custom/protonvpn",
+        "group/sys"
+        // "clock",
+        // "custom/protonvpn",
     ],
 
     "custom/obs": {
@@ -38,7 +38,9 @@
         "orientation": "horizontal",        // or "horizontal" / "vertical"
         "modules": [
             // "cpu", "memory",
-            "disk",
+            // "disk",
+            "clock",
+            "custom/protonvpn",
         ]
     },
 

@@ -5,6 +5,27 @@ alias img="~/dotfiles/scripts/img.sh"
 alias gssh="~/dotfiles/scripts/ssh.sh"
 alias open="xdg-open"
 
+alias gvim="nvim --listen \"$(pwd)/server.pipe\""
+
+# new note
+n() {
+    local name="$*"
+    local today
+    today=$(date +"%Y-%m-%d")
+    local dir="$HOME/notes"
+    # if no arg given, default to "note"
+    if [ -z "$name" ]; then
+        name="note"
+    fi
+    # format arg
+    name=$(echo "$name" | xargs | tr -s ' ' '-' | sed 's/-$//' | tr '[:upper:]' '[:lower:]')
+    local file="$dir/${name}_${today}.md"
+    mkdir -p "$dir"
+    # create empty file if it doesn't exist
+    [ -f "$file" ] || touch "$file"
+    nvim "$file"
+}
+
 unzip() {
     if [[ "$1" == *".tar.gz" ]]; then
         tar -xf "$1"
@@ -94,3 +115,5 @@ alias em=$EM_PICKER
 DEV_PICKER="/Users/simondanielsson/dotfiles/scripts/devicon-picker.sh"
 alias devicon=$DEV_PICKER
 alias dev=$DEV_PICKER
+
+
