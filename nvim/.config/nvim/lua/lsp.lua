@@ -39,10 +39,11 @@ function M.setup()
 
     vim.filetype.add({
         extension = {
-            h = 'h',
+            h = 'c',
             d = 'd',
             odin = 'odin',
             cs = 'cs',
+            mmd = 'mmd',
             el = 'el',
             c3 = 'c3',
             kl = 'kl',
@@ -301,6 +302,7 @@ function M.setup()
                 ["el"]        = true,
                 ["oil"]       = true,
                 ["text"]      = true,
+                ["mmd"]      = true,
                 ["typ"]       = true,
                 ["gitignore"] = true,
                 ["dosini"]    = true,
