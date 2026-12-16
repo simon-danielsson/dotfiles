@@ -1,17 +1,12 @@
 {
     "layer": "top",
     "reload_style_on_change": true,
-    // "margin-top": 10,
-    // "margin-left": 10,
-    // "margin-right": 10,
     "modules-left": ["sway/workspaces", "sway/mode", "sway/window"],
     "modules-center": [],
     "modules-right": [
         "custom/obs",
         "custom/gelly",
         "group/sys"
-        // "clock",
-        // "custom/protonvpn",
     ],
 
     "custom/obs": {
@@ -37,8 +32,6 @@
     "group/sys": {
         "orientation": "horizontal",        // or "horizontal" / "vertical"
         "modules": [
-            // "cpu", "memory",
-            // "disk",
             "clock",
             "custom/protonvpn",
         ]
@@ -55,23 +48,6 @@
         "interval": 3,
         "on-click": "~/.config/waybar/scripts/protonvpn.sh toggle",
         "tooltip": true
-    },
-
-    "cpu": {
-        "format": " {usage}%",
-    },
-
-    "memory": {
-        "format": " {percentage}%",
-    },
-
-    "pulseaudio": {
-        "format": "󰓃 {volume}%",
-        "on-click": "GTK_THEME=Adwaita-dark pavucontrol"
-    },
-
-    "disk": {
-        "format": "  {free}"
     },
 
     "clock": {

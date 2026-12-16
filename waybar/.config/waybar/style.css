@@ -16,11 +16,8 @@ window#waybar {
     color: @fg;
 }
 
-#sys {
-    background-color: @bg;
+#window {
     color: @accent;
-    margin-left: 5px;
-    margin-right: 5px;
 }
 
 #custom-gelly {
@@ -41,33 +38,22 @@ window#waybar {
     background-color: @bg;
     color: @accent;
     padding: 0 10px 0 0px;
+    padding-right: 12px;
+    background-color: @bg;
+}
+#custom-protonvpn.connected {
+    color: @green;
+}
+#custom-protonvpn.disconnected {
+    color: @red;
 }
 
-#custom-obs,
-#pulseaudio {
+#custom-obs {
     background-color: @bg;
     color: @accent;
     padding: 0 10px 0 10px;
     margin-left: 5px;
     margin-right: 5px;
-}
-
-#custom-protonvpn {
-    padding-right: 12px;
-    background-color: @bg;
-}
-
-#custom-protonvpn.connected {
-    color: @green;
-}
-
-#custom-protonvpn.disconnected {
-    color: @red;
-}
-
-#pulseaudio:hover {
-    background-color: @accent;
-    color: @fg;
 }
 
 #workspaces button {
@@ -95,6 +81,3 @@ window#waybar {
     background-color: @red;
 }
 
-#window {
-    color: @accent;
-}
