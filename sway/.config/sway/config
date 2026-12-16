@@ -47,7 +47,10 @@ bindsym $mod+d exec $menu
 floating_modifier $mod normal
 
 # Reload the configuration file
-bindsym $mod+Shift+c reload
+bindsym $mod+Shift+r reload
+
+# Reload the configuration file
+bindsym $mod+Shift+c floating toggle, resize set 80 ppt 70 ppt, move position center
 
 # Exit sway (logs you out of your Wayland session)
 # bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
@@ -206,13 +209,20 @@ gaps inner 10
 smart_borders on
 focus_follows_mouse yes
 
+# @define-color bg      #1c1c1c;
+# @define-color fg      #fafafa;
+# @define-color accent  #757575;
+# @define-color accent2 #3a3a3a;
+# @define-color red     #c5577c;
+# @define-color green   #54be35;
+
 # Rose Pine theme
-set $base #191724
-set $base_transp #191724d1
+set $base #1c1c1c
+set $base_transp #1c1c1cd1
 set $surface #1f1d2e
-set $overlay #26233a
-set $muted #6e6a86
-set $text #e0def4
+set $overlay #757575
+set $muted #3a3a3a
+set $text #fafafa
 set $love #eb6f92
 set $rose #ebbcba
 set $iris #c4a7e7
@@ -225,30 +235,10 @@ client.focused_inactive $surface  $surface  $text     $surface   $surface
 client.focused          $overlay  $overlay  $text     $muted     $muted
 client.urgent           $love     $love     $base     $love      $love
 
-# output * bg ~/Pictures/Wallpapers/gruvbox_image40.png fill
-# output * bg ~/Pictures/Wallpapers/1168619.png fill
-output * bg ~/Pictures/Wallpapers/a_mountain_range_with_snow_on_top.jpeg fill
-# output * bg ~/Pictures/Wallpapers/pasutar-night-landscape-10290591.jpg fill
-
-# output * bg ~/Pictures/Wallpapers/ink_wave.png fill
-# output * bg ~/Pictures/Wallpapers/oled-mountains.jpg fill
+output * bg #2c2c2c solid_color
 
 bar {
     swaybar_command waybar
-# position top
-#     status_command waybar
-#         status_command while ~/.config/sway/status.sh; do sleep 1; done
-#         colors {
-#             statusline $iris
-#                 background $base
-# #       kind               border  background  text
-#                 focused_workspace  $muted   $muted       $text
-#                 active_workspace   $muted   $muted       $text
-#                 inactive_workspace $overlay   $overlay      $muted
-#                 urgent_workspace   #ff0000 #900000 #f00000
-#                 binding_mode       #ff0000 #900000 #ff0000
-#         }
-#     font pango: Maple Mono NF 10
 }
 
 include /etc/sway/config.d/*
