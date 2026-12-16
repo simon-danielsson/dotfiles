@@ -220,8 +220,8 @@ focus_follows_mouse yes
 set $base #1c1c1c
 set $base_transp #1c1c1cd1
 set $surface #1f1d2e
-set $overlay #757575
-set $muted #3a3a3a
+set $muted #757575
+set $overlay #3a3a3a
 set $text #fafafa
 set $love #eb6f92
 set $rose #ebbcba
