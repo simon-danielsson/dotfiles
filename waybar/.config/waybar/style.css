@@ -1,70 +1,31 @@
-@define-color rp_base        #191724;
-@define-color rp_surface     #1f1d2e;
-@define-color rp_overlay     #26233a;
-
-@define-color rp_text        #e0def4;
-@define-color rp_muted       #6e6a86;
-@define-color rp_subtle      #908caa;
-
-@define-color rp_love        #eb6f92;
-@define-color rp_gold        #f6c177;
-@define-color rp_rose        #ebbcba;
-@define-color rp_pine        #31748f;
-@define-color rp_foam        #9ccfd8;
-@define-color rp_iris        #c4a7e7;
-
-@define-color rp_highlight_high #403d52;
-@define-color rp_highlight_med  #403d52;
-@define-color rp_highlight_low  #21202e;
-
-/* convenience variables */
-@define-color bg     @rp_base;
-@define-color fg     @rp_text;
-@define-color border @rp_highlight_med;
-@define-color accent @rp_rose;
+@define-color bg      #1c1c1c;
+@define-color fg      #fafafa;
+@define-color accent  #757575;
+@define-color accent2 #3a3a3a;
+@define-color red     #c5577c;
+@define-color green   #54be35;
 
 * {
-    font-family: MapleMono NF, monospace;
-    font-size: 14px;
-    border-radius: 999px;
+    font-family: Adwaita Sans, Maple Mono NF, sans-serif, monospace;
+    font-size: 13px;
+    border-radius: 0;
 }
 
 window#waybar {
-    background-color:  transparent;
+    background-color:  @bg;
     color: @fg;
-}
-
-#window,
-#workspaces {
-    margin: 0 4px;
-}
-
-/* If workspaces is the leftmost module, omit left margin */
-.modules-left > widget:first-child > #workspaces {
-    margin-left: 0;
-}
-
-/* If workspaces is the rightmost module, omit right margin */
-.modules-right > widget:last-child > #workspaces {
-    margin-right: 0;
 }
 
 #sys {
     background-color: @bg;
-    color: @rp_subtle;
+    color: @accent;
     margin-left: 5px;
     margin-right: 5px;
 }
 
 #custom-gelly {
-    /* color: #cdd6f4; */
-    /* background: rgba(49, 50, 68, 0.75); */
-    /* padding: 0 10px; */
-    /* margin: 4px 6px; */
-    /* border-radius: 8px; */
-    /* font-size: 13px; */
     background-color: @bg;
-    color: @rp_subtle;
+    color: @accent;
     padding: 0 10px 0 10px;
     margin-left: 5px;
     margin-right: 5px;
@@ -72,87 +33,68 @@ window#waybar {
 
 #clock {
     background-color: @bg;
-    color: @rp_subtle;
+    color: @accent;
     padding: 0 10px 0 10px;
-    /* margin-left: 5px; */
-    /* margin-right: 0px; */
-
 }
+
 #custom-protonvpn {
     background-color: @bg;
-    color: @rp_subtle;
+    color: @accent;
     padding: 0 10px 0 0px;
 }
 
 #custom-obs,
 #pulseaudio {
     background-color: @bg;
-    color: @rp_subtle;
+    color: @accent;
     padding: 0 10px 0 10px;
     margin-left: 5px;
     margin-right: 5px;
 }
 
-#battery,
-#temperature,
-#backlight,
-#network,
-#custom-media,
-#tray,
-#mode,
-#idle_inhibitor,
-#scratchpad,
-#power-profiles-daemon,
-#mpd {
-    padding: 0 10px;
-    color: @fg;
-}
-
-#cpu,
-#memory,
-#disk
-{
-    padding: 0 10px;
-    color: @rp_subtle;
-}
-
 #custom-protonvpn {
-    /* padding: 0 11px 0 8px; */
+    padding-right: 12px;
     background-color: @bg;
 }
 
 #custom-protonvpn.connected {
-    color: #50fa7b;
+    color: @green;
 }
 
 #custom-protonvpn.disconnected {
-    color: #ff5555;
+    color: @red;
 }
 
 #pulseaudio:hover {
-    background-color: @rp_muted;
+    background-color: @accent;
     color: @fg;
 }
 
 #workspaces button {
-    padding: 0 0px;
+    padding: 0;
+    padding-left: 10px;
+    padding-right: 10px;
     transition: none;
 }
 
 #workspaces>* {
     padding-left: 0px;
-    color: @rp_subtle;
+    color: @accent;
+}
+#workspaces {
+    padding-right: 16px;
 }
 
 #workspaces button.focused, #workspaces button.active {
-    background-color: @bg;
+    background-color: @accent2;
+    font-weight: 600;
     color: @fg;
 }
 
 #workspaces button.urgent {
-    background-color: @rp_foam;
+    background-color: @red;
 }
 
 #window {
-    color: @rp_subtle;
+    color: @accent;
 }

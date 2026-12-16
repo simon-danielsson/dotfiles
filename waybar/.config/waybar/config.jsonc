@@ -1,9 +1,9 @@
 {
     "layer": "top",
     "reload_style_on_change": true,
-    "margin-top": 10,
-    "margin-left": 10,
-    "margin-right": 10,
+    // "margin-top": 10,
+    // "margin-left": 10,
+    // "margin-right": 10,
     "modules-left": ["sway/workspaces", "sway/mode", "sway/window"],
     "modules-center": [],
     "modules-right": [
