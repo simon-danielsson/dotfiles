@@ -318,6 +318,8 @@ function M.setup()
                 cmd("normal! gg=G")
             elseif ft == "rust" then
                 cmd("normal! gg=G")
+            elseif ft == "lua" then
+                cmd("normal! gg=G")
             elseif ft == "bash" then
                 cmd("normal! gg=G")
             elseif ft == "python" then

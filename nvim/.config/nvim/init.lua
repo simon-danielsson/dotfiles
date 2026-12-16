@@ -2,7 +2,6 @@ require('options').setup()
 require('keymaps').setup()
 require('theme').setup()
 require('statusline').setup()
-
 require('autocommands').setup()
 require('godot').setup()
 require('lsp').setup()

@@ -21,20 +21,25 @@ local overrides = {
     csTodo             = { link = "Todo" },
     RenderMarkdownTodo = { link = "Todo" },
 
-    Normal             = { ctermbg = "none", bg = "none" },
-    NormalNC           = { ctermbg = "none", bg = "none" },
+    Normal              = {bg = "none", ctermbg = "none"},
     StatusLineHidden   = { link = "Comment" },
     StatusLine         = { link = "Comment" },
     StatusLineNC       = { link = "Comment" },
-    CursorLine         = { bg = "#1F1D2E" },
+    CursorLine         = { link = "ColorColumn" },
 
-    CursorLineNr       = { fg = "#E0DEF4", bg = "#1F1D2E", bold = true },
-    SignColumn         = { link = "CursorLine" },
-    FoldColumn         = { link = "CursorLine" },
-    LineNr             = { fg = "#6E6A86", bg = "#1F1D2E" },
+    TabLineSel         = { bg = "none",  bold = true },
+    TabLineModified    = { bg = "none" },
+
+    TabLine            = { link = "Comment" },
+    TabLineFill        = { bg = "none", bold = true },
+
+    Pmenu              = {bg = "none", ctermbg = "none"},
+    FloatBorder        = { fg = "#3a3a3a", bg = "none" },
+    PmenuBorder        = { link = "FloatBorder"},
+    TelescopeBorder    = { link = "FloatBorder"},
+    PmenuSel           = {link = "CursorLine"},
 
     TelescopeSelection = { link = "PmenuSel" },
-    TelescopeNormal    = { link = "PmenuBorder" },
 }
 
 function M.setup()
@@ -42,8 +47,7 @@ function M.setup()
     vim.diagnostic.config({ float = { border = "rounded" }, })
     vim.opt.pumborder = "rounded"
 
-    vim.pack.add({ "https://github.com/rose-pine/neovim.git" })
-    cmd.colorscheme("rose-pine")
+    cmd.colorscheme("habamax")
 
     for group, opts in pairs(overrides) do
         vim.api.nvim_set_hl(0, group, opts)

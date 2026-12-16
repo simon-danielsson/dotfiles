@@ -3,7 +3,7 @@ local M = {}
 function M.setup()
     vim.o.laststatus = 3
 
-    vim.o.statusline = "%#StatusLine#%=%l:%c %P"
+    vim.o.statusline = "%#StatusLine#%F%=%l:%c %P"
 
     vim.api.nvim_create_autocmd({ "TermClose", "BufEnter" }, {
         pattern = "*",

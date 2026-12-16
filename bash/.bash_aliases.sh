@@ -29,6 +29,8 @@ n() {
 unzip() {
     if [[ "$1" == *".tar.gz" ]]; then
         tar -xf "$1"
+    elif [[ "$1" == *".tar.bz2" ]]; then
+        tar -xf "$1"
     elif [[ "$1" == *".tar.zst" ]]; then
         tar --zstd -xvf "$1"
     elif [[ "$1" == *".tgz" ]]; then
