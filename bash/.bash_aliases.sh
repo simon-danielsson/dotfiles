@@ -26,8 +26,10 @@ n() {
     nvim "$file"
 }
 
-unzip() {
+gunzip() {
     if [[ "$1" == *".tar.gz" ]]; then
+        tar -xf "$1"
+    elif [[ "$1" == *".tar.xz" ]]; then
         tar -xf "$1"
     elif [[ "$1" == *".tar.bz2" ]]; then
         tar -xf "$1"
