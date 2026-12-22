@@ -1,0 +1,1123 @@
+return {
+config = {
+	MAINWIND = {
+		cursor_x = 8.0,
+		cursor_y = 604.0,
+		h = 600.0,
+		w = 800.0,
+		x = 560.0,
+		y = 253.0
+	},
+	SEARCH = "",
+	active_filter_disables_filter_keys = false,
+	always_add_to_track = false,
+	always_on_top = true,
+	appearance_override = {
+		accent = "13BD99",
+		mode = "dark"
+	},
+	browse_sidebar_open = true,
+	chains_sidebar_open = false,
+	close_if_unfocused = true,
+	color_result_types = false,
+	colors = {
+		default = {
+			guid = "default",
+			preset_name = "Default"
+		}
+	},
+	disable_animations = true,
+	disable_filter_keys = false,
+	disable_folder_items = false,
+	disable_multiadd_confirmation = false,
+	double_click_collapse = true,
+	enable_synonyms = false,
+	esc_always_closes_script = false,
+	fav_order = {
+		"JS:Goniometer",
+		"JS:Tukanoplex Tape Echo S2 (Tukan)",
+		"JS:Echo and Reverb S3 (Tukan)",
+		"VST:BitGlitter (airwindows)",
+		"VST:GlitchShifter (airwindows)",
+		"VST:ReaLimit (Cockos)",
+		"VST:ReaGate (Cockos)",
+		"VST:Drive (airwindows)",
+		"JS:Moog 4-Pole Filter",
+		"VSTi:ReaSamplOmatic5000 (Cockos)",
+		"VST3:RX 11 Guitar De-noise (iZotope)",
+		"VST3:RX 11 Voice De-noise (iZotope)",
+		"VST3:RX 11 Spectral De-noise (iZotope)",
+		"VST3:RX 11 De-reverb (iZotope)",
+		"CLAP:Autogain Stereo (LSP CLAP)",
+		"CLAP:Autogain Mono (LSP CLAP)",
+		"VST:AutoPan (airwindows)",
+		"VST3:Auto-Tune Pro (Antares)",
+		"VST3:TDR Kotelnikov (Tokyo Dawn Labs)",
+		"VST:ReaComp (Cockos)",
+		"VST:ReaEQ (Cockos)",
+		"VST3:Archetype John Mayer X (Neural DSP)",
+		"VST3:Archetype Plini (Neural DSP)",
+		"VST3:Archetype Cory Wong (Neural DSP)",
+		"VST3:StandardCLIP (SIR Audio Tools)",
+		"VST3:Ozone 12 Dynamic EQ (iZotope)",
+		"VST3:Ozone 12 Equalizer (iZotope)",
+		"JS:NC76 S2 (Tukan)"
+	},
+	favorites_before_recent = false,
+	favorites_section = false,
+	folders_sidebar_open = true,
+	follow_reaper_theme_docked = false,
+	font = "Verdana",
+	font_nvk_sans_migrated = true,
+	font_scales = {
+		results = 1,
+		search = 1
+	},
+	font_size = 12,
+	font_size_reinit = true,
+	force_resizeable_window = false,
+	fuzzy_search = true,
+	fx_alt_mode = 0,
+	fx_order = {
+		"other",
+		"vst3",
+		"vst3i",
+		"vst",
+		"vsti",
+		"au",
+		"aui",
+		"jsfx",
+		"clap",
+		"clapi",
+		"lv2",
+		"lv2i",
+		disabled = {
+			other = true
+		}
+	},
+	fx_show_ui_in_tcp = {
+		
+	},
+	fx_sidebar_open = true,
+	hide_project_folder_path = false,
+	hide_project_path = false,
+	hide_tooltips = false,
+	highlight_matching_text = true,
+	include_folder_name = false,
+	inline_secondary_text = false,
+	inst_add_new_track = false,
+	inst_autoarm = false,
+	keep_window_focused_after_adding_fx = false,
+	keys = {
+		
+	},
+	last_cursor_context = 0,
+	last_project_update_length = 0.092326308999873,
+	load_last_search_on_startup = false,
+	minimenu = {
+		auto_assign_mode = "left",
+		chain_library_version = 1,
+		close_if_unfocused = true,
+		folder_actions = {
+			
+		},
+		root = {
+			children = {
+				{
+					children = {
+						
+					},
+					dynamic = "recent_actions",
+					id = "{FAB3976D-9A7D-7F69-66C7-CD2764086B58}",
+					key = "A",
+					label = "Actions",
+					recent_at_bottom = true
+				},
+				{
+					children = {
+						{
+							children = {
+								
+							},
+							dynamic = "chain_library",
+							id = "{F874C430-392E-E3A8-1FAF-04A2F9697402}",
+							key = "B",
+							label = "Browse all chains",
+							recent_at_bottom = true
+						}
+					},
+					dynamic = "recent_chains",
+					id = "{F7955660-F998-276C-2093-9BE1A36A0AA5}",
+					key = "C",
+					label = "Chains",
+					recent_at_bottom = true
+				},
+				{
+					children = {
+						
+					},
+					dynamic = "recent_fx",
+					id = "{B61AA397-C2DA-449D-4360-77B9C447FCB4}",
+					key = "F",
+					label = "FX",
+					recent_at_bottom = true
+				},
+				{
+					children = {
+						
+					},
+					dynamic = "recent_projects",
+					id = "{6AD6F857-FA02-736E-121F-736BFEBE0094}",
+					key = "R",
+					label = "Projects",
+					recent_at_bottom = true
+				}
+			}
+		},
+		spawn = "mouse",
+		window = {
+			x = 860.0,
+			y = 487.0
+		}
+	},
+	mix_results_by_relevance = false,
+	name_tracks_after_fx = "off",
+	named_tracks_only = false,
+	new_collections_show_in_results = false,
+	new_instance_close = false,
+	only_show_main_section = false,
+	open_projects_in_new_tab = false,
+	pallette_close_if_unfocused = true,
+	persistent_mode = true,
+	prefer_focused_fx = false,
+	project_directories = {
+		"/home/simon/music/misc-projects/",
+		"/home/simon/music/mixing-mastering/"
+	},
+	project_directories_sort = "Name",
+	project_fx_open = "window",
+	recent = {
+		{
+			id = "mixbus/default mixbus 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "JS:White Noise Generator",
+			type = "jsfx"
+		},
+		{
+			id = "JS:VU Meter (ZenoMOD)",
+			type = "jsfx"
+		},
+		{
+			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "reverb, echo (send)/large church 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "reverb, echo (send)/vocal echo 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "general/accent (insert) 2026-12-18.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "JS:Goniometer",
+			type = "jsfx"
+		},
+		{
+			id = "VST3:EQ Curve Analyzer 2 (Bertom)",
+			type = "vst3"
+		},
+		{
+			id = "general/accent (send) 2026-12-18.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "VST3i:MODO DRUM (IK Multimedia) (32 out)",
+			type = "vst3i"
+		},
+		{
+			id = "/home/simon/.config/REAPER/TrackTemplates/send effects 2026-12-18.RTrackTemplate",
+			type = "track template"
+		},
+		{
+			id = "VST:ReaVerb (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VST:Mastering2 (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:WoodenBox (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "JS:Echo and Reverb S3 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "VST:GlitchShifter (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:BitGlitter (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:ReaLimit (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VST:Noise (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "JS:Moog 4-Pole Filter",
+			type = "jsfx"
+		},
+		{
+			id = "VST:ReaComp (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VST:Reverb (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:ReaEQ (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VSTi:ReaSamplOmatic5000 (Cockos)",
+			type = "vsti"
+		},
+		{
+			id = "VST3i:DecentSampler (Decidedly)",
+			type = "vst3i"
+		},
+		{
+			id = "JS:Tukanoplex Tape Echo S2 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "JS:NC76 S2 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "VST:Drive (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:AutoPan (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "JS:Flanger",
+			type = "jsfx"
+		},
+		{
+			id = "CLAP:Flanger Stereo (LSP CLAP)",
+			type = "clap"
+		},
+		{
+			id = "LV2:LSP Flanger Stereo (LSP LV2)",
+			type = "lv2"
+		},
+		{
+			id = "VST:kCathedral5 (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST3:Auto-Tune Pro (Antares)",
+			type = "vst3"
+		},
+		{
+			id = "JS:NC76 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "JS:NC76B (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "VST3:Archetype Cory Wong (Neural DSP)",
+			type = "vst3"
+		}
+	},
+	recent_chains = {
+		{
+			id = "mixbus/default mixbus 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "reverb, echo (send)/large church 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "reverb, echo (send)/vocal echo 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "general/accent (insert) 2026-12-18.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "general/accent (send) 2026-12-18.RfxChain",
+			type = "chain"
+		}
+	},
+	recent_fx = {
+		{
+			id = "JS:White Noise Generator",
+			type = "jsfx"
+		},
+		{
+			id = "JS:VU Meter (ZenoMOD)",
+			type = "jsfx"
+		},
+		{
+			id = "JS:Goniometer",
+			type = "jsfx"
+		},
+		{
+			id = "VST3:EQ Curve Analyzer 2 (Bertom)",
+			type = "vst3"
+		},
+		{
+			id = "VST3i:MODO DRUM (IK Multimedia) (32 out)",
+			type = "vst3i"
+		},
+		{
+			id = "VST:ReaVerb (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VST:Mastering2 (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:WoodenBox (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "JS:Echo and Reverb S3 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "VST:GlitchShifter (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:BitGlitter (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:ReaLimit (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VST:Noise (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "JS:Moog 4-Pole Filter",
+			type = "jsfx"
+		},
+		{
+			id = "VST:ReaComp (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VST:Reverb (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:ReaEQ (Cockos)",
+			type = "vst"
+		},
+		{
+			id = "VSTi:ReaSamplOmatic5000 (Cockos)",
+			type = "vsti"
+		},
+		{
+			id = "VST3i:DecentSampler (Decidedly)",
+			type = "vst3i"
+		},
+		{
+			id = "JS:Tukanoplex Tape Echo S2 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "JS:NC76 S2 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "VST:Drive (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST:AutoPan (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "JS:Flanger",
+			type = "jsfx"
+		},
+		{
+			id = "CLAP:Flanger Stereo (LSP CLAP)",
+			type = "clap"
+		},
+		{
+			id = "LV2:LSP Flanger Stereo (LSP LV2)",
+			type = "lv2"
+		},
+		{
+			id = "VST:kCathedral5 (airwindows)",
+			type = "vst"
+		},
+		{
+			id = "VST3:Auto-Tune Pro (Antares)",
+			type = "vst3"
+		},
+		{
+			id = "JS:NC76 (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "JS:NC76B (Tukan)",
+			type = "jsfx"
+		},
+		{
+			id = "VST3:Archetype Cory Wong (Neural DSP)",
+			type = "vst3"
+		}
+	},
+	recent_results_amount = 10,
+	remove_duplicate_fx = true,
+	remove_missing_project_files = false,
+	rescan_project_directories_on_startup = false,
+	result_actions_on_hover = false,
+	result_usage = {
+		{
+			count = 3.9976315679062,
+			id = "mixbus/default mixbus 2026-12-22.RfxChain",
+			last_used = 1797943412,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "JS:White Noise Generator",
+			last_used = 1797941769,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "JS:VU Meter (ZenoMOD)",
+			last_used = 1797940186,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
+			last_used = 1797939901,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "reverb, echo (send)/large church 2026-12-22.RfxChain",
+			last_used = 1797939887,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "reverb, echo (send)/vocal echo 2026-12-22.RfxChain",
+			last_used = 1797939877,
+			type = "chain"
+		},
+		{
+			count = 1.941593445701,
+			id = "general/accent (insert) 2026-12-18.RfxChain",
+			last_used = 1797937950,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "JS:Goniometer",
+			last_used = 1797935154,
+			type = "jsfx"
+		},
+		{
+			count = 1.9998926820443,
+			id = "VST3:EQ Curve Analyzer 2 (Bertom)",
+			last_used = 1797933620,
+			type = "vst3"
+		},
+		{
+			count = 1,
+			id = "general/accent (send) 2026-12-18.RfxChain",
+			last_used = 1797625858,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "VST3i:MODO DRUM (IK Multimedia) (32 out)",
+			last_used = 1797610724,
+			type = "vst3i"
+		},
+		{
+			count = 1.9999536486393,
+			id = "/home/simon/.config/REAPER/TrackTemplates/send effects 2026-12-18.RTrackTemplate",
+			last_used = 1797603187,
+			type = "track template"
+		},
+		{
+			count = 1,
+			id = "VST:ReaVerb (Cockos)",
+			last_used = 1797595261,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:Mastering2 (airwindows)",
+			last_used = 1797528847,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:WoodenBox (airwindows)",
+			last_used = 1797528499,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "JS:Echo and Reverb S3 (Tukan)",
+			last_used = 1797528108,
+			type = "jsfx"
+		},
+		{
+			count = 1.9999844898824,
+			id = "VST:GlitchShifter (airwindows)",
+			last_used = 1797528040,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:BitGlitter (airwindows)",
+			last_used = 1797527992,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:ReaLimit (Cockos)",
+			last_used = 1797527754,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:Noise (airwindows)",
+			last_used = 1797527696,
+			type = "vst"
+		},
+		{
+			count = 1.9756220636655,
+			id = "JS:Moog 4-Pole Filter",
+			last_used = 1797527679,
+			type = "jsfx"
+		},
+		{
+			count = 4.9656442552141,
+			id = "VST:ReaComp (Cockos)",
+			last_used = 1797465579,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:Reverb (airwindows)",
+			last_used = 1797464243,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:ReaEQ (Cockos)",
+			last_used = 1797441662,
+			type = "vst"
+		},
+		{
+			count = 1.9935906539317,
+			id = "VSTi:ReaSamplOmatic5000 (Cockos)",
+			last_used = 1797424887,
+			type = "vsti"
+		},
+		{
+			count = 1,
+			id = "VST3i:DecentSampler (Decidedly)",
+			last_used = 1797422078,
+			type = "vst3i"
+		},
+		{
+			count = 1.9943338398974,
+			id = "JS:Tukanoplex Tape Echo S2 (Tukan)",
+			last_used = 1797421176,
+			type = "jsfx"
+		},
+		{
+			count = 2.9990359237885,
+			id = "JS:NC76 S2 (Tukan)",
+			last_used = 1797390248,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "VST:Drive (airwindows)",
+			last_used = 1797390198,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST:AutoPan (airwindows)",
+			last_used = 1797389226,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "JS:Flanger",
+			last_used = 1797389186,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "CLAP:Flanger Stereo (LSP CLAP)",
+			last_used = 1797389176,
+			type = "clap"
+		},
+		{
+			count = 1,
+			id = "LV2:LSP Flanger Stereo (LSP LV2)",
+			last_used = 1797389167,
+			type = "lv2"
+		},
+		{
+			count = 1,
+			id = "VST:kCathedral5 (airwindows)",
+			last_used = 1797389146,
+			type = "vst"
+		},
+		{
+			count = 1,
+			id = "VST3:Auto-Tune Pro (Antares)",
+			last_used = 1797387673,
+			type = "vst3"
+		},
+		{
+			count = 1,
+			id = "JS:NC76 (Tukan)",
+			last_used = 1797387445,
+			type = "jsfx"
+		},
+		{
+			count = 1.999998930329,
+			id = "JS:NC76B (Tukan)",
+			last_used = 1797387443,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "VST3:Archetype Cory Wong (Neural DSP)",
+			last_used = 1797387198,
+			type = "vst3"
+		}
+	},
+	results_layout = "compact",
+	results_order = {
+		"fx",
+		"chain",
+		"track template",
+		"action",
+		"project",
+		"project template",
+		"track",
+		"take",
+		"take marker",
+		"region",
+		"marker",
+		"folder item",
+		"subproject",
+		disabled = {
+			action = true,
+			subproject = true
+		}
+	},
+	reveal_hidden_tracks = false,
+	scale = 1,
+	search_history = {
+		{
+			folders = {
+				
+			},
+			query = "white",
+			time = 1797941769
+		},
+		{
+			folders = {
+				
+			},
+			query = "mixbus",
+			time = 1797940403
+		},
+		{
+			folders = {
+				
+			},
+			query = "zeno",
+			time = 1797940186
+		},
+		{
+			folders = {
+				
+			},
+			query = "vocal e",
+			time = 1797939877
+		},
+		{
+			folders = {
+				
+			},
+			query = "accent",
+			time = 1797937950
+		},
+		{
+			folders = {
+				
+			},
+			query = "gonio",
+			time = 1797935154
+		},
+		{
+			folders = {
+				
+			},
+			query = "bertom",
+			time = 1797933018
+		},
+		{
+			folders = {
+				
+			},
+			query = "modo",
+			time = 1797610724
+		},
+		{
+			folders = {
+				
+			},
+			query = "reaverb",
+			time = 1797595261
+		},
+		{
+			folders = {
+				
+			},
+			query = "master",
+			time = 1797528847
+		},
+		{
+			folders = {
+				
+			},
+			query = "box",
+			time = 1797528499
+		},
+		{
+			folders = {
+				
+			},
+			query = "echo",
+			time = 1797528108
+		},
+		{
+			folders = {
+				
+			},
+			query = "glit",
+			time = 1797527992
+		},
+		{
+			folders = {
+				
+			},
+			query = "realimi",
+			time = 1797527754
+		},
+		{
+			folders = {
+				
+			},
+			query = "noise",
+			time = 1797527696
+		},
+		{
+			folders = {
+				
+			},
+			query = "moog",
+			time = 1797527679
+		},
+		{
+			folders = {
+				
+			},
+			query = "reacomp",
+			time = 1797465579
+		},
+		{
+			folders = {
+				
+			},
+			query = "rever",
+			time = 1797464243
+		},
+		{
+			folders = {
+				
+			},
+			query = "reaeq",
+			time = 1797441662
+		},
+		{
+			folders = {
+				
+			},
+			query = "sampl",
+			time = 1797424887
+		},
+		{
+			folders = {
+				
+			},
+			query = "decen",
+			time = 1797422078
+		},
+		{
+			folders = {
+				
+			},
+			query = "drive",
+			time = 1797390198
+		},
+		{
+			folders = {
+				
+			},
+			query = "tape echo",
+			time = 1797389303
+		},
+		{
+			folders = {
+				
+			},
+			query = "filter",
+			time = 1797389244
+		},
+		{
+			folders = {
+				
+			},
+			query = "pan",
+			time = 1797389226
+		},
+		{
+			folders = {
+				
+			},
+			query = "flange",
+			time = 1797389186
+		},
+		{
+			folders = {
+				
+			},
+			query = "fla",
+			time = 1797389176
+		},
+		{
+			folders = {
+				
+			},
+			query = "flan",
+			time = 1797389167
+		},
+		{
+			folders = {
+				
+			},
+			query = "airwindows ca",
+			time = 1797389146
+		},
+		{
+			folders = {
+				
+			},
+			query = "samplom",
+			time = 1797388820
+		},
+		{
+			filter = "marker",
+			folders = {
+				
+			},
+			query = "2",
+			time = 1797387791
+		},
+		{
+			folders = {
+				
+			},
+			query = "aut",
+			time = 1797387673
+		},
+		{
+			folders = {
+				
+			},
+			query = "76",
+			time = 1797387637
+		},
+		{
+			folders = {
+				
+			},
+			query = "cory",
+			time = 1797387198
+		}
+	},
+	search_scale = 1,
+	search_selected_scope = true,
+	selected_folders = {
+		"All"
+	},
+	show_active_takes_only = false,
+	show_chain_effects = true,
+	show_command_id = false,
+	show_fx = true,
+	show_fx_browser = true,
+	show_fx_developers = true,
+	show_new_section = true,
+	show_result_favorite = true,
+	show_section = false,
+	show_sidebar_add_button = true,
+	show_sticky_section_title = false,
+	sidebar_on_left = false,
+	sort_method = "Relevance",
+	style_values = {
+		
+	},
+	style_vars = {
+		
+	},
+	suggested_results_amount = 12,
+	tab_activates_filter_keys = false,
+	track_templates_sidebar_open = false,
+	usage_ranking_enabled = true,
+	use_legacy_search = false,
+	version = "2.6.1",
+	visualfx = false,
+	visualfx_capture_graphical_jsfx = true,
+	visualfx_chain_mosaic = true,
+	visualfx_columns = 3,
+	visualfx_full_height = 180,
+	visualfx_image_cache_mib = 192,
+	visualfx_layout = "tiles",
+	visualfx_list_height = 40,
+	visualfx_template_mosaic = true
+},
+fav = {
+	["CLAP:Autogain Mono (LSP CLAP)"]=true,
+	["CLAP:Autogain Stereo (LSP CLAP)"]=true,
+	["JS:Echo and Reverb S3 (Tukan)"]=true,
+	["JS:Goniometer"]=true,
+	["JS:Moog 4-Pole Filter"]=true,
+	["JS:NC76 S2 (Tukan)"]=true,
+	["JS:Tukanoplex Tape Echo S2 (Tukan)"]=true,
+	["VST3:Archetype Cory Wong (Neural DSP)"]=true,
+	["VST3:Archetype John Mayer X (Neural DSP)"]=true,
+	["VST3:Archetype Plini (Neural DSP)"]=true,
+	["VST3:Auto-Tune Pro (Antares)"]=true,
+	["VST3:Ozone 12 Dynamic EQ (iZotope)"]=true,
+	["VST3:Ozone 12 Equalizer (iZotope)"]=true,
+	["VST3:RX 11 De-reverb (iZotope)"]=true,
+	["VST3:RX 11 Guitar De-noise (iZotope)"]=true,
+	["VST3:RX 11 Spectral De-noise (iZotope)"]=true,
+	["VST3:RX 11 Voice De-noise (iZotope)"]=true,
+	["VST3:StandardCLIP (SIR Audio Tools)"]=true,
+	["VST3:TDR Kotelnikov (Tokyo Dawn Labs)"]=true,
+	["VST:AutoPan (airwindows)"]=true,
+	["VST:BitGlitter (airwindows)"]=true,
+	["VST:Drive (airwindows)"]=true,
+	["VST:GlitchShifter (airwindows)"]=true,
+	["VST:ReaComp (Cockos)"]=true,
+	["VST:ReaEQ (Cockos)"]=true,
+	["VST:ReaGate (Cockos)"]=true,
+	["VST:ReaLimit (Cockos)"]=true,
+	["VSTi:ReaSamplOmatic5000 (Cockos)"]=true
+},
+folders = {
+	{
+		all = true,
+		id = "All",
+		name = "All"
+	},
+	{
+		id = "{0426B4D7-36DF-29F8-8281-A4D38F8133E2}",
+		name = "/home/simon/music/misc-projects/",
+		results = {
+			["/home/simon/music/misc-projects/first-test/first-test.RPP"]=true,
+			["/home/simon/music/misc-projects/gitarr sigma 2/._gitarr sigma 2.RPP"]=true,
+			["/home/simon/music/misc-projects/gitarr sigma 2/gitarr sigma 2.RPP"]=true,
+			["/home/simon/music/misc-projects/house reaper/._house reaper.RPP"]=true,
+			["/home/simon/music/misc-projects/house reaper/house reaper.RPP"]=true,
+			["/home/simon/music/misc-projects/house-vibe/house-vibe.RPP"]=true,
+			["/home/simon/music/misc-projects/incomplete djungle/incomplete djungle.RPP"]=true,
+			["/home/simon/music/misc-projects/stereo och midside/._stereo och midside.RPP"]=true,
+			["/home/simon/music/misc-projects/stereo och midside/stereo och midside.RPP"]=true
+		},
+		show_in_results = false,
+		type = "project"
+	},
+	{
+		id = "{0316CD38-A62E-813D-90BC-3A4A535781D6}",
+		name = "/home/simon/music/mixing-mastering/",
+		results = {
+			["/home/simon/music/mixing-mastering/dummy-multitracks/OurGoodWolf_Tourism_Full/projects/2026-12-10/2026-12-10.RPP"]=true,
+			["/home/simon/music/mixing-mastering/dummy-multitracks/Soren_ALittleLate_Full/projects/2026-12-09/2026-12-09.RPP"]=true,
+			["/home/simon/music/mixing-mastering/hjalmar_movements/master live/._movements master live (442hz) 2026-06-13.RPP"]=true,
+			["/home/simon/music/mixing-mastering/hjalmar_movements/master live/._movements master live 2026-05-25.RPP"]=true,
+			["/home/simon/music/mixing-mastering/hjalmar_movements/master live/movements master live (442hz) 2026-06-13.RPP"]=true,
+			["/home/simon/music/mixing-mastering/hjalmar_movements/master live/movements master live 2026-05-25.RPP"]=true,
+			["/home/simon/music/mixing-mastering/jakob-popek_next-chapter/next_chapter_2026-10-20/._next_chapter_2026-10-20.RPP"]=true,
+			["/home/simon/music/mixing-mastering/jakob-popek_next-chapter/next_chapter_2026-10-20/._next_chapter_2026-10-21.RPP"]=true,
+			["/home/simon/music/mixing-mastering/jakob-popek_next-chapter/next_chapter_2026-10-20/next_chapter_2026-10-20.RPP"]=true,
+			["/home/simon/music/mixing-mastering/jakob-popek_next-chapter/next_chapter_2026-10-20/next_chapter_2026-10-21.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/._05-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/._07-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/._12-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/._16-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/05-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/07-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/12-05-2026.RPP"]=true,
+			["/home/simon/music/mixing-mastering/johan-abrahamsson_havet/16-05-2026.RPP"]=true
+		},
+		show_in_results = false,
+		type = "project"
+	}
+}
+}

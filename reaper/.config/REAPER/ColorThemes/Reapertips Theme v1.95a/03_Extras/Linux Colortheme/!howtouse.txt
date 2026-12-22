@@ -1,2 +1,0 @@
-If you are on linux, this is what FTC uses and it looks awesome!
-To use this, just place the file “libSwell-user.colortheme” into REAPER’s resource path.  (In REAPER, go to Options > Show REAPER resource path, and place the file in there)
