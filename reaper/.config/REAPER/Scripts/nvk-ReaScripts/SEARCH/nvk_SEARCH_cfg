@@ -8,7 +8,7 @@ config = {
 		x = 560.0,
 		y = 253.0
 	},
-	SEARCH = "",
+	SEARCH = "guitar amp",
 	active_filter_disables_filter_keys = false,
 	always_add_to_track = false,
 	always_on_top = true,
@@ -34,6 +34,8 @@ config = {
 	enable_synonyms = false,
 	esc_always_closes_script = false,
 	fav_order = {
+		"general/guitar amp (insert) 2026-12-22.RfxChain",
+		"general/VU Meter 2026-12-22.RfxChain",
 		"JS:Goniometer",
 		"JS:Tukanoplex Tape Echo S2 (Tukan)",
 		"JS:Echo and Reverb S3 (Tukan)",
@@ -111,7 +113,7 @@ config = {
 	keys = {
 		
 	},
-	last_cursor_context = 0,
+	last_cursor_context = 1,
 	last_project_update_length = 0.092326308999873,
 	load_last_search_on_startup = false,
 	minimenu = {
@@ -198,12 +200,12 @@ config = {
 	project_fx_open = "window",
 	recent = {
 		{
-			id = "mixbus/default mixbus 2026-12-22.RfxChain",
+			id = "general/guitar amp (insert) 2026-12-22.RfxChain",
 			type = "chain"
 		},
 		{
-			id = "JS:White Noise Generator",
-			type = "jsfx"
+			id = "general/VU Meter 2026-12-22.RfxChain",
+			type = "chain"
 		},
 		{
 			id = "JS:VU Meter (ZenoMOD)",
@@ -212,6 +214,14 @@ config = {
 		{
 			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
 			type = "chain"
+		},
+		{
+			id = "mixbus/default mixbus 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "JS:White Noise Generator",
+			type = "jsfx"
 		},
 		{
 			id = "reverb, echo (send)/large church 2026-12-22.RfxChain",
@@ -352,11 +362,19 @@ config = {
 	},
 	recent_chains = {
 		{
-			id = "mixbus/default mixbus 2026-12-22.RfxChain",
+			id = "general/guitar amp (insert) 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "general/VU Meter 2026-12-22.RfxChain",
 			type = "chain"
 		},
 		{
 			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "mixbus/default mixbus 2026-12-22.RfxChain",
 			type = "chain"
 		},
 		{
@@ -378,11 +396,11 @@ config = {
 	},
 	recent_fx = {
 		{
-			id = "JS:White Noise Generator",
+			id = "JS:VU Meter (ZenoMOD)",
 			type = "jsfx"
 		},
 		{
-			id = "JS:VU Meter (ZenoMOD)",
+			id = "JS:White Noise Generator",
 			type = "jsfx"
 		},
 		{
@@ -509,6 +527,30 @@ config = {
 	result_actions_on_hover = false,
 	result_usage = {
 		{
+			count = 1.9983889475199,
+			id = "general/guitar amp (insert) 2026-12-22.RfxChain",
+			last_used = 1797956114,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "general/VU Meter 2026-12-22.RfxChain",
+			last_used = 1797956100,
+			type = "chain"
+		},
+		{
+			count = 1.9971772061805,
+			id = "JS:VU Meter (ZenoMOD)",
+			last_used = 1797956042,
+			type = "jsfx"
+		},
+		{
+			count = 1.9990886987484,
+			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
+			last_used = 1797945015,
+			type = "chain"
+		},
+		{
 			count = 3.9976315679062,
 			id = "mixbus/default mixbus 2026-12-22.RfxChain",
 			last_used = 1797943412,
@@ -519,18 +561,6 @@ config = {
 			id = "JS:White Noise Generator",
 			last_used = 1797941769,
 			type = "jsfx"
-		},
-		{
-			count = 1,
-			id = "JS:VU Meter (ZenoMOD)",
-			last_used = 1797940186,
-			type = "jsfx"
-		},
-		{
-			count = 1,
-			id = "reverb, echo (send)/spring 2026-12-22.RfxChain",
-			last_used = 1797939901,
-			type = "chain"
 		},
 		{
 			count = 1,
@@ -764,6 +794,34 @@ config = {
 			folders = {
 				
 			},
+			query = "guitar amp",
+			time = 1797956114
+		},
+		{
+			folders = {
+				
+			},
+			query = "vu me",
+			time = 1797956100
+		},
+		{
+			folders = {
+				
+			},
+			query = "zeno",
+			time = 1797956042
+		},
+		{
+			folders = {
+				
+			},
+			query = "spring",
+			time = 1797945015
+		},
+		{
+			folders = {
+				
+			},
 			query = "white",
 			time = 1797941769
 		},
@@ -773,13 +831,6 @@ config = {
 			},
 			query = "mixbus",
 			time = 1797940403
-		},
-		{
-			folders = {
-				
-			},
-			query = "zeno",
-			time = 1797940186
 		},
 		{
 			folders = {
@@ -1029,7 +1080,7 @@ config = {
 	track_templates_sidebar_open = false,
 	usage_ranking_enabled = true,
 	use_legacy_search = false,
-	version = "2.6.1",
+	version = "2.7.0",
 	visualfx = false,
 	visualfx_capture_graphical_jsfx = true,
 	visualfx_chain_mosaic = true,
@@ -1068,7 +1119,9 @@ fav = {
 	["VST:ReaEQ (Cockos)"]=true,
 	["VST:ReaGate (Cockos)"]=true,
 	["VST:ReaLimit (Cockos)"]=true,
-	["VSTi:ReaSamplOmatic5000 (Cockos)"]=true
+	["VSTi:ReaSamplOmatic5000 (Cockos)"]=true,
+	["general/VU Meter 2026-12-22.RfxChain"]=true,
+	["general/guitar amp (insert) 2026-12-22.RfxChain"]=true
 },
 folders = {
 	{
