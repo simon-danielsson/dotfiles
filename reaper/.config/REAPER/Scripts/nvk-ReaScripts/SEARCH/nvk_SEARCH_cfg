@@ -8,7 +8,7 @@ config = {
 		x = 560.0,
 		y = 253.0
 	},
-	SEARCH = "guitar amp",
+	SEARCH = "dexed",
 	active_filter_disables_filter_keys = false,
 	always_add_to_track = false,
 	always_on_top = true,
@@ -34,6 +34,9 @@ config = {
 	enable_synonyms = false,
 	esc_always_closes_script = false,
 	fav_order = {
+		"CLAP:Dexed (Digital Suburban)",
+		"VSTi:ReaSynth (Cockos)",
+		"VST:ReaDelay (Cockos)",
 		"general/guitar amp (insert) 2026-12-22.RfxChain",
 		"general/VU Meter 2026-12-22.RfxChain",
 		"JS:Goniometer",
@@ -113,7 +116,7 @@ config = {
 	keys = {
 		
 	},
-	last_cursor_context = 1,
+	last_cursor_context = 0,
 	last_project_update_length = 0.092326308999873,
 	load_last_search_on_startup = false,
 	minimenu = {
@@ -199,6 +202,22 @@ config = {
 	project_directories_sort = "Name",
 	project_fx_open = "window",
 	recent = {
+		{
+			id = "CLAP:Dexed (Digital Suburban)",
+			type = "clapi"
+		},
+		{
+			id = "JS:MIDI Chorderizer",
+			type = "jsfx"
+		},
+		{
+			id = "VSTi:ReaSynth (Cockos)",
+			type = "vsti"
+		},
+		{
+			id = "VST:ReaDelay (Cockos)",
+			type = "vst"
+		},
 		{
 			id = "general/guitar amp (insert) 2026-12-22.RfxChain",
 			type = "chain"
@@ -396,6 +415,22 @@ config = {
 	},
 	recent_fx = {
 		{
+			id = "CLAP:Dexed (Digital Suburban)",
+			type = "clapi"
+		},
+		{
+			id = "JS:MIDI Chorderizer",
+			type = "jsfx"
+		},
+		{
+			id = "VSTi:ReaSynth (Cockos)",
+			type = "vsti"
+		},
+		{
+			id = "VST:ReaDelay (Cockos)",
+			type = "vst"
+		},
+		{
 			id = "JS:VU Meter (ZenoMOD)",
 			type = "jsfx"
 		},
@@ -526,6 +561,30 @@ config = {
 	rescan_project_directories_on_startup = false,
 	result_actions_on_hover = false,
 	result_usage = {
+		{
+			count = 1,
+			id = "CLAP:Dexed (Digital Suburban)",
+			last_used = 1798047933,
+			type = "clapi"
+		},
+		{
+			count = 1,
+			id = "JS:MIDI Chorderizer",
+			last_used = 1798047206,
+			type = "jsfx"
+		},
+		{
+			count = 1.9996864571148,
+			id = "VSTi:ReaSynth (Cockos)",
+			last_used = 1798046113,
+			type = "vsti"
+		},
+		{
+			count = 1,
+			id = "VST:ReaDelay (Cockos)",
+			last_used = 1798042500,
+			type = "vst"
+		},
 		{
 			count = 1.9983889475199,
 			id = "general/guitar amp (insert) 2026-12-22.RfxChain",
@@ -790,6 +849,41 @@ config = {
 	reveal_hidden_tracks = false,
 	scale = 1,
 	search_history = {
+		{
+			folders = {
+				
+			},
+			query = "dexed",
+			time = 1798047933
+		},
+		{
+			folders = {
+				
+			},
+			query = "midi",
+			time = 1798047206
+		},
+		{
+			folders = {
+				
+			},
+			query = "reasy",
+			time = 1798046113
+		},
+		{
+			folders = {
+				
+			},
+			query = "reas",
+			time = 1798044354
+		},
+		{
+			folders = {
+				
+			},
+			query = "readel",
+			time = 1798042500
+		},
 		{
 			folders = {
 				
@@ -1094,6 +1188,7 @@ config = {
 fav = {
 	["CLAP:Autogain Mono (LSP CLAP)"]=true,
 	["CLAP:Autogain Stereo (LSP CLAP)"]=true,
+	["CLAP:Dexed (Digital Suburban)"]=true,
 	["JS:Echo and Reverb S3 (Tukan)"]=true,
 	["JS:Goniometer"]=true,
 	["JS:Moog 4-Pole Filter"]=true,
@@ -1116,10 +1211,12 @@ fav = {
 	["VST:Drive (airwindows)"]=true,
 	["VST:GlitchShifter (airwindows)"]=true,
 	["VST:ReaComp (Cockos)"]=true,
+	["VST:ReaDelay (Cockos)"]=true,
 	["VST:ReaEQ (Cockos)"]=true,
 	["VST:ReaGate (Cockos)"]=true,
 	["VST:ReaLimit (Cockos)"]=true,
 	["VSTi:ReaSamplOmatic5000 (Cockos)"]=true,
+	["VSTi:ReaSynth (Cockos)"]=true,
 	["general/VU Meter 2026-12-22.RfxChain"]=true,
 	["general/guitar amp (insert) 2026-12-22.RfxChain"]=true
 },

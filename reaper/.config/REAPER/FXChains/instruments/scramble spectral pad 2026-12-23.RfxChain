@@ -1,0 +1,192 @@
+BYPASS 0 0
+<JS midi/midi_arp ""
+  9.5 1 0 1 12 -12 0 127 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {8474BEFE-77C1-3D09-D1AC-5F1C570F9650}
+<PROGRAMENV 0 0 "Rate (x BPM) / MIDI Arpeggiator"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 1 0.192
+  MODWND 0 744 359 1175 747
+>
+<PROGRAMENV 3 0 "Number Of Variants / MIDI Arpeggiator"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 1 0
+  MODWND 0 1279 477 1710 865
+>
+WAK 0 0
+BYPASS 0 0
+<VST "VSTi: ReaSynth (Cockos)" reasynth.vst.so 0 "" 1919251321<5653547265737972656173796E746800> ""
+  eXNlcu9e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABEAAAAAAAAAAAAEAA=
+  776t3g3wrd6yGzA/5BcEP57vpz4AAAAAAADAPs5NAD9Rpis+BFaOPkREAD80Cgg/sHLoPgAAAD8AAAAAAAAAAAAAAAA=
+  AAAQAAAA
+>
+FXID {D6997FE6-3650-4EC4-5625-E1047E7D31EF}
+<PROGRAMENV 0:_Attack 0 "Attack / ReaSynth"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 0.094 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.697769 0
+  MODWND 0 744 359 1175 747
+>
+<PROGRAMENV 9:_Sustain 0 "Sustain / ReaSynth"
+  PARAMBASE 1
+  LFO 1
+  LFOWT 0.424 -1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.885361 0
+  MODWND 0 744 359 1175 747
+>
+WAK 0 0
+BYPASS 0 0
+<JS utility/chanmix2 ""
+  0 -0.91 0 0 0.95 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {E85272F1-D2DB-DBAD-43AD-7A8141AA7750}
+<PROGRAMENV 1 0 "Left Pan / Stereo Channel Volume/Pan/Polarity Control"
+  PARAMBASE -1
+  LFO 1
+  LFOWT 0.103 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.864517 0
+  MODWND 0 1386 455 1817 843
+>
+<PROGRAMENV 4 0 "Right Pan / Stereo Channel Volume/Pan/Polarity Control"
+  PARAMBASE 1
+  LFO 1
+  LFOWT 0.065 -1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.833252 0
+  MODWND 0 182 431 613 819
+>
+WAK 0 0
+BYPASS 0 0
+<JS Liteon/applefilter72db ""
+  0 2 4.65 3 2 65.15 2.02 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {89386C21-DD0F-23EA-A3F5-714C9FBE1D2D}
+<PROGRAMENV 5 0 "LP Cutoff (Scale) / Apple 12-Pole Filter"
+  PARAMBASE 50
+  LFO 1
+  LFOWT 0.268 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.124573 0.207
+  MODWND 0 744 359 1175 747
+>
+<PROGRAMENV 2 0 "HP Cutoff (Scale) / Apple 12-Pole Filter"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 0.108 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.927048 0
+  MODWND 0 744 359 1175 747
+>
+WAK 0 0
+BYPASS 0 0
+<JS sstillwell/chorus_stereo ""
+  58 4 0.6 0.79 -6 -34 0 0.25 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {60BC6FDF-3313-232E-5548-D42B5A7DDD30}
+<PROGRAMENV 1 1 "Number Of Voices / Chorus"
+  PARAMBASE 1
+  LFO 1
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 0
+  LFOSPEED 0.812408 0
+  MODWND 0 1270 539 1701 927
+>
+<PROGRAMENV 2 1 "Rate (Hz) (0=tempo sync) / Chorus"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 0.051 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 0
+  LFOSPEED 0.603973 0
+  MODWND 0 1423 409 1854 797
+>
+WAK 0 0
+BYPASS 0 0
+<JS synthesis/spectral_hold ""
+  6 0.19 0.17 0 -150 0 0 0 1 1 0.83 1.5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {557CCDD8-5802-FCC8-D980-80B17BB5D3A5}
+<PROGRAMENV 11 0 "auto-update every (s) / Spectral Hold"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 0.067 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 0.260055 0
+  MODWND 0 744 359 1175 747
+>
+<PROGRAMENV 10 0 "mix-in on update / Spectral Hold"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 1 0
+  MODWND 0 744 359 1175 747
+>
+<PROGRAMENV 1 0 "analysis overlap / Spectral Hold"
+  PARAMBASE 0.01
+  LFO 1
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 1 0
+  MODWND 0 1145 447 1576 835
+>
+<PROGRAMENV 2 0 "output overlap / Spectral Hold"
+  PARAMBASE 0.1
+  LFO 1
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 5
+  LFOSYNC 0 0 1
+  LFOSPEED 1 0
+  MODWND 0 744 359 1175 747
+>
+WAK 0 0

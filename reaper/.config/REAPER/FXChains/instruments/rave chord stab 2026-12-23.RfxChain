@@ -1,0 +1,142 @@
+BYPASS 0 0
+<JS midi/midi_chorderizer ""
+  14 3 7 0 1 1 0 127 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {6C27F332-15CE-AAE9-BF15-951682EFB685}
+WAK 0 0
+BYPASS 0 0
+<JS midi/midi_velocitycontrol ""
+  1 0 127 127 0 127 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {424D3DB1-3BF1-2A81-A84C-6F438BAF6927}
+WAK 0 0
+BYPASS 0 0
+<VST "VSTi: ReaSynth (Cockos)" reasynth.vst.so 0 "" 1919251321<5653547265737972656173796E746800> ""
+  eXNlcu9e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABEAAAAAAAAAAAAEAA=
+  776t3g3wrd6mm8Q7ecQwPXe+3z49Chc/5/tJP85NAD/pZ4g9wcqhPfYoAD8AAIA/5dAiPwAAAD8AAAAAAAAAAAAAAAA=
+  AAAQAAAA
+>
+FXID {57799F06-B82D-5F13-EBA1-4101F997F864}
+WAK 0 0
+BYPASS 0 0
+<JS Liteon/moog24db ""
+  0 0 93.75 0.144 13.1 0 0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {B9C93F2E-6497-881F-9FEF-DAC191992817}
+<PROGRAMENV 2 0 "Cutoff (Scale) / Moog 4-Pole Filter"
+  PARAMBASE 99.6
+  LFO 1
+  LFOWT 0.07 -1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 0
+  LFOSYNC 0 0 1
+  LFOSPEED 0.067727 0
+  MODWND 0 394 387 825 775
+>
+WAK 0 0
+BYPASS 0 0
+<JS utility/dither_psycho ""
+  8 3 0 2 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {FE20A87D-634F-0B13-0BA1-E4AD32738E4B}
+WAK 0 0
+BYPASS 0 0
+<JS loser/waveShapingDstr ""
+  19.6 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {744E9EB9-AB4F-7EA6-EE7C-DD1B1979C24D}
+WAK 0 0
+BYPASS 0 0
+<JS sstillwell/chorus_stereo ""
+  108 2 0.12 0.7 0 -30 0 0.6875 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+>
+FXID {FEF9BD4B-64E2-1C1C-138C-5549DDAE3366}
+WAK 0 0
+BYPASS 0 0
+<VST "VST: ReaDelay (Cockos)" readelay.vst.so 0 "Drunk Width" 1919247468<5653547265646C72656164656C617900> ""
+  bGRlcu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAeAAAAAEAAAAAABAA
+  AAAAAAAAAAACAAAALAAAAAIAAAAAAAAAKYduPkdgMT8AAAAAAACAPwAAAACtQQQ3AAAAAAAAgD8AAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAIA/AAAAAJ3X4DgAAAAA
+  AACAPwAAAAAAAIA/AACAPwAAgD8AAIA/
+  AERlZmF1bHQgUGhhc2V5IERlbGF5ABAAAAA=
+>
+FXID {2AA8DB5C-26FB-5A02-DC92-C427C007ACCC}
+PRESETNAME "Default Phasey Delay"
+<PROGRAMENV 15:_2__Feedback 0 "2: Feedback / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 5:_1__Feedback 0 ""
+>
+<PROGRAMENV 14:_2__Length__musical_ 0 "2: Length (musical) / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 4:_1__Length__musical_ 0.0001 ""
+  MODWND 0 744 411 1175 695
+>
+<PROGRAMENV 13:_2__Length__time_ 0 "2: Length (time) / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 3:_1__Length__time_ 0 ""
+>
+<PROGRAMENV 18:_2__Resolution 0 "2: Resolution / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 8:_1__Resolution 0 ""
+>
+<PROGRAMENV 17:_2__Hipass 0 "2: Hipass / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 7:_1__Hipass 0 ""
+>
+<PROGRAMENV 16:_2__Lowpass 0 "2: Lowpass / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 6:_1__Lowpass 0 ""
+>
+<PROGRAMENV 19:_2__Stereo_width 0 "2: Stereo width / Drunk Width"
+  PARAMBASE 0
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK 1 7:0 9:_1__Stereo_width 0 ""
+>
+<PROGRAMENV 21:_2__Pan 0 "2: Pan / Drunk Width"
+  PARAMBASE 1
+  LFO 0
+  LFOWT 1 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  PLINK -1 7:0 11:_1__Pan 0 ""
+  MODWND 0 1249 519 1680 803
+>
+<PROGRAMENV 4:_1__Length__musical_ 0 "1: Length (musical) / Drunk Width"
+  PARAMBASE 0
+  LFO 1
+  LFOWT 0.000015 1
+  AUDIOCTL 0
+  AUDIOCTLWT 1 1
+  LFOSHAPE 0
+  LFOSYNC 0 0 1
+  LFOSPEED 0.082886 0.485
+  MODWND 0 744 359 1175 747
+>
+WAK 0 0
