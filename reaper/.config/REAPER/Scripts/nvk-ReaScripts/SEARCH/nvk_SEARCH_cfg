@@ -8,7 +8,7 @@ config = {
 		x = 560.0,
 		y = 253.0
 	},
-	SEARCH = "delay simpl",
+	SEARCH = "room",
 	active_filter_disables_filter_keys = false,
 	always_add_to_track = false,
 	always_on_top = true,
@@ -34,6 +34,9 @@ config = {
 	enable_synonyms = false,
 	esc_always_closes_script = false,
 	fav_order = {
+		"reverb, echo/room (send) 2026-12-26.RfxChain",
+		"VST3i:CS-80 V4 (Arturia)",
+		"JS:Flanger",
 		"reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
 		"CLAP:Dexed (Digital Suburban)",
 		"VSTi:ReaSynth (Cockos)",
@@ -117,7 +120,7 @@ config = {
 	keys = {
 		
 	},
-	last_cursor_context = 1,
+	last_cursor_context = 0,
 	last_project_update_length = 0.092326308999873,
 	load_last_search_on_startup = false,
 	minimenu = {
@@ -204,6 +207,34 @@ config = {
 	project_fx_open = "window",
 	recent = {
 		{
+			id = "reverb, echo/room (send) 2026-12-26.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "VST3i:Piano V3 (Arturia)",
+			type = "vst3i"
+		},
+		{
+			id = "JS:Flanger",
+			type = "jsfx"
+		},
+		{
+			id = "VST3i:CS-80 V4 (Arturia)",
+			type = "vst3i"
+		},
+		{
+			id = "VST3i:Jun-6 V (Arturia)",
+			type = "vst3i"
+		},
+		{
+			id = "CLAP:Dexed (Digital Suburban)",
+			type = "clapi"
+		},
+		{
+			id = "JS:NC76 S2 (Tukan)",
+			type = "jsfx"
+		},
+		{
 			id = "reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
 			type = "chain"
 		},
@@ -218,10 +249,6 @@ config = {
 		{
 			id = "JS:Spectral Hold (Cockos)",
 			type = "jsfx"
-		},
-		{
-			id = "CLAP:Dexed (Digital Suburban)",
-			type = "clapi"
 		},
 		{
 			id = "JS:MIDI Chorderizer",
@@ -352,20 +379,12 @@ config = {
 			type = "jsfx"
 		},
 		{
-			id = "JS:NC76 S2 (Tukan)",
-			type = "jsfx"
-		},
-		{
 			id = "VST:Drive (airwindows)",
 			type = "vst"
 		},
 		{
 			id = "VST:AutoPan (airwindows)",
 			type = "vst"
-		},
-		{
-			id = "JS:Flanger",
-			type = "jsfx"
 		},
 		{
 			id = "CLAP:Flanger Stereo (LSP CLAP)",
@@ -397,6 +416,10 @@ config = {
 		}
 	},
 	recent_chains = {
+		{
+			id = "reverb, echo/room (send) 2026-12-26.RfxChain",
+			type = "chain"
+		},
 		{
 			id = "reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
 			type = "chain"
@@ -440,16 +463,36 @@ config = {
 	},
 	recent_fx = {
 		{
+			id = "VST3i:Piano V3 (Arturia)",
+			type = "vst3i"
+		},
+		{
+			id = "JS:Flanger",
+			type = "jsfx"
+		},
+		{
+			id = "VST3i:CS-80 V4 (Arturia)",
+			type = "vst3i"
+		},
+		{
+			id = "VST3i:Jun-6 V (Arturia)",
+			type = "vst3i"
+		},
+		{
+			id = "CLAP:Dexed (Digital Suburban)",
+			type = "clapi"
+		},
+		{
+			id = "JS:NC76 S2 (Tukan)",
+			type = "jsfx"
+		},
+		{
 			id = "JS:Waveshaping Distortion",
 			type = "jsfx"
 		},
 		{
 			id = "JS:Spectral Hold (Cockos)",
 			type = "jsfx"
-		},
-		{
-			id = "CLAP:Dexed (Digital Suburban)",
-			type = "clapi"
 		},
 		{
 			id = "JS:MIDI Chorderizer",
@@ -544,20 +587,12 @@ config = {
 			type = "jsfx"
 		},
 		{
-			id = "JS:NC76 S2 (Tukan)",
-			type = "jsfx"
-		},
-		{
 			id = "VST:Drive (airwindows)",
 			type = "vst"
 		},
 		{
 			id = "VST:AutoPan (airwindows)",
 			type = "vst"
-		},
-		{
-			id = "JS:Flanger",
-			type = "jsfx"
 		},
 		{
 			id = "CLAP:Flanger Stereo (LSP CLAP)",
@@ -596,8 +631,50 @@ config = {
 	result_usage = {
 		{
 			count = 1,
+			id = "reverb, echo/room (send) 2026-12-26.RfxChain",
+			last_used = 1798257806,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "VST3i:Piano V3 (Arturia)",
+			last_used = 1798256939,
+			type = "vst3i"
+		},
+		{
+			count = 1.8566851193509,
+			id = "JS:Flanger",
+			last_used = 1798256844,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "VST3i:CS-80 V4 (Arturia)",
+			last_used = 1798256807,
+			type = "vst3i"
+		},
+		{
+			count = 1,
+			id = "VST3i:Jun-6 V (Arturia)",
+			last_used = 1798256784,
+			type = "vst3i"
+		},
+		{
+			count = 1.963456997895,
+			id = "CLAP:Dexed (Digital Suburban)",
+			last_used = 1798256749,
+			type = "clapi"
+		},
+		{
+			count = 3.5698726150186,
+			id = "JS:NC76 S2 (Tukan)",
+			last_used = 1798256502,
+			type = "jsfx"
+		},
+		{
+			count = 1.9944795652331,
 			id = "reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
-			last_used = 1798225255,
+			last_used = 1798256306,
 			type = "chain"
 		},
 		{
@@ -617,12 +694,6 @@ config = {
 			id = "JS:Spectral Hold (Cockos)",
 			last_used = 1798224817,
 			type = "jsfx"
-		},
-		{
-			count = 1,
-			id = "CLAP:Dexed (Digital Suburban)",
-			last_used = 1798047933,
-			type = "clapi"
 		},
 		{
 			count = 1,
@@ -817,12 +888,6 @@ config = {
 			type = "jsfx"
 		},
 		{
-			count = 2.9990359237885,
-			id = "JS:NC76 S2 (Tukan)",
-			last_used = 1797390248,
-			type = "jsfx"
-		},
-		{
 			count = 1,
 			id = "VST:Drive (airwindows)",
 			last_used = 1797390198,
@@ -833,12 +898,6 @@ config = {
 			id = "VST:AutoPan (airwindows)",
 			last_used = 1797389226,
 			type = "vst"
-		},
-		{
-			count = 1,
-			id = "JS:Flanger",
-			last_used = 1797389186,
-			type = "jsfx"
 		},
 		{
 			count = 1,
@@ -910,8 +969,50 @@ config = {
 			folders = {
 				
 			},
+			query = "room",
+			time = 1798257806
+		},
+		{
+			folders = {
+				
+			},
+			query = "arturia",
+			time = 1798256939
+		},
+		{
+			folders = {
+				
+			},
+			query = "flan",
+			time = 1798256844
+		},
+		{
+			folders = {
+				
+			},
+			query = "artur",
+			time = 1798256784
+		},
+		{
+			folders = {
+				
+			},
+			query = "dexed",
+			time = 1798256749
+		},
+		{
+			folders = {
+				
+			},
+			query = "76",
+			time = 1798256502
+		},
+		{
+			folders = {
+				
+			},
 			query = "delay simpl",
-			time = 1798225255
+			time = 1798256306
 		},
 		{
 			folders = {
@@ -933,13 +1034,6 @@ config = {
 			},
 			query = "spectral",
 			time = 1798224817
-		},
-		{
-			folders = {
-				
-			},
-			query = "dexed",
-			time = 1798047933
 		},
 		{
 			folders = {
@@ -1183,13 +1277,6 @@ config = {
 			folders = {
 				
 			},
-			query = "flan",
-			time = 1797389167
-		},
-		{
-			folders = {
-				
-			},
 			query = "airwindows ca",
 			time = 1797389146
 		},
@@ -1214,13 +1301,6 @@ config = {
 			},
 			query = "aut",
 			time = 1797387673
-		},
-		{
-			folders = {
-				
-			},
-			query = "76",
-			time = 1797387637
 		},
 		{
 			folders = {
@@ -1275,6 +1355,7 @@ fav = {
 	["CLAP:Autogain Stereo (LSP CLAP)"]=true,
 	["CLAP:Dexed (Digital Suburban)"]=true,
 	["JS:Echo and Reverb S3 (Tukan)"]=true,
+	["JS:Flanger"]=true,
 	["JS:Goniometer"]=true,
 	["JS:Moog 4-Pole Filter"]=true,
 	["JS:NC76 S2 (Tukan)"]=true,
@@ -1291,6 +1372,7 @@ fav = {
 	["VST3:RX 11 Voice De-noise (iZotope)"]=true,
 	["VST3:StandardCLIP (SIR Audio Tools)"]=true,
 	["VST3:TDR Kotelnikov (Tokyo Dawn Labs)"]=true,
+	["VST3i:CS-80 V4 (Arturia)"]=true,
 	["VST:AutoPan (airwindows)"]=true,
 	["VST:BitGlitter (airwindows)"]=true,
 	["VST:Drive (airwindows)"]=true,
@@ -1304,7 +1386,8 @@ fav = {
 	["VSTi:ReaSynth (Cockos)"]=true,
 	["general/VU Meter 2026-12-22.RfxChain"]=true,
 	["general/guitar amp (insert) 2026-12-22.RfxChain"]=true,
-	["reverb, echo/delay simple (insert) 2026-12-23.RfxChain"]=true
+	["reverb, echo/delay simple (insert) 2026-12-23.RfxChain"]=true,
+	["reverb, echo/room (send) 2026-12-26.RfxChain"]=true
 },
 folders = {
 	{
