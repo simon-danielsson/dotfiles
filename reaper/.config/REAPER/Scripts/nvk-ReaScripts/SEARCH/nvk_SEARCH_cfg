@@ -8,7 +8,7 @@ config = {
 		x = 560.0,
 		y = 253.0
 	},
-	SEARCH = "dexed",
+	SEARCH = "delay simpl",
 	active_filter_disables_filter_keys = false,
 	always_add_to_track = false,
 	always_on_top = true,
@@ -34,6 +34,7 @@ config = {
 	enable_synonyms = false,
 	esc_always_closes_script = false,
 	fav_order = {
+		"reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
 		"CLAP:Dexed (Digital Suburban)",
 		"VSTi:ReaSynth (Cockos)",
 		"VST:ReaDelay (Cockos)",
@@ -116,7 +117,7 @@ config = {
 	keys = {
 		
 	},
-	last_cursor_context = 0,
+	last_cursor_context = 1,
 	last_project_update_length = 0.092326308999873,
 	load_last_search_on_startup = false,
 	minimenu = {
@@ -202,6 +203,22 @@ config = {
 	project_directories_sort = "Name",
 	project_fx_open = "window",
 	recent = {
+		{
+			id = "reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "JS:Waveshaping Distortion",
+			type = "jsfx"
+		},
+		{
+			id = "drums/snap (insert) 2026-12-18.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "JS:Spectral Hold (Cockos)",
+			type = "jsfx"
+		},
 		{
 			id = "CLAP:Dexed (Digital Suburban)",
 			type = "clapi"
@@ -381,6 +398,14 @@ config = {
 	},
 	recent_chains = {
 		{
+			id = "reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
+			type = "chain"
+		},
+		{
+			id = "drums/snap (insert) 2026-12-18.RfxChain",
+			type = "chain"
+		},
+		{
 			id = "general/guitar amp (insert) 2026-12-22.RfxChain",
 			type = "chain"
 		},
@@ -414,6 +439,14 @@ config = {
 		}
 	},
 	recent_fx = {
+		{
+			id = "JS:Waveshaping Distortion",
+			type = "jsfx"
+		},
+		{
+			id = "JS:Spectral Hold (Cockos)",
+			type = "jsfx"
+		},
 		{
 			id = "CLAP:Dexed (Digital Suburban)",
 			type = "clapi"
@@ -561,6 +594,30 @@ config = {
 	rescan_project_directories_on_startup = false,
 	result_actions_on_hover = false,
 	result_usage = {
+		{
+			count = 1,
+			id = "reverb, echo/delay simple (insert) 2026-12-23.RfxChain",
+			last_used = 1798225255,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "JS:Waveshaping Distortion",
+			last_used = 1798225098,
+			type = "jsfx"
+		},
+		{
+			count = 1,
+			id = "drums/snap (insert) 2026-12-18.RfxChain",
+			last_used = 1798225074,
+			type = "chain"
+		},
+		{
+			count = 1,
+			id = "JS:Spectral Hold (Cockos)",
+			last_used = 1798224817,
+			type = "jsfx"
+		},
 		{
 			count = 1,
 			id = "CLAP:Dexed (Digital Suburban)",
@@ -849,6 +906,34 @@ config = {
 	reveal_hidden_tracks = false,
 	scale = 1,
 	search_history = {
+		{
+			folders = {
+				
+			},
+			query = "delay simpl",
+			time = 1798225255
+		},
+		{
+			folders = {
+				
+			},
+			query = "wave",
+			time = 1798225098
+		},
+		{
+			folders = {
+				
+			},
+			query = "snap",
+			time = 1798225074
+		},
+		{
+			folders = {
+				
+			},
+			query = "spectral",
+			time = 1798224817
+		},
 		{
 			folders = {
 				
@@ -1218,7 +1303,8 @@ fav = {
 	["VSTi:ReaSamplOmatic5000 (Cockos)"]=true,
 	["VSTi:ReaSynth (Cockos)"]=true,
 	["general/VU Meter 2026-12-22.RfxChain"]=true,
-	["general/guitar amp (insert) 2026-12-22.RfxChain"]=true
+	["general/guitar amp (insert) 2026-12-22.RfxChain"]=true,
+	["reverb, echo/delay simple (insert) 2026-12-23.RfxChain"]=true
 },
 folders = {
 	{
