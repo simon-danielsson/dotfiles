@@ -78,7 +78,6 @@ alias nv=$NVIM
 alias nvm=$NVIM
 alias nvi=$NVIM
 alias nimv=$NVIM
-alias vim=$NVIM
 alias nim=$NVIM
 alias vnim=$NVIM
 alias nivm=$NVIM

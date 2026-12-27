@@ -73,7 +73,7 @@ window#waybar {
 
 #workspaces button.focused, #workspaces button.active {
     background-color: @accent2;
-    font-weight: 600;
+    font-weight: 800;
     color: @fg;
 }
 

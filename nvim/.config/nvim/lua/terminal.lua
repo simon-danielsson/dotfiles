@@ -18,7 +18,7 @@ function M.setup()
     end, { desc = "Open terminal" })
 
     local function find_runnable(start_path)
-        local candidates = { "nob", "build.sh", "run", "run.py" }
+        local candidates = { "nob","build_examples.sh", "build.sh", "run", "run.py" }
         local dir = vim.fn.fnamemodify(start_path, ":p:h")
         while dir ~= "/" do
             for _, candidate in ipairs(candidates) do
