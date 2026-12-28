@@ -19,6 +19,7 @@ bindsym Print exec ~/dotfiles/scripts/screenshot.sh
 
 # application launcher
 set $menu pgrep wofi >/dev/null 2>&1 && killall wofi || wofi --show drun
+# set $menu ulauncher-toggle
 
 input type:touchpad {
     natural_scroll disabled
@@ -176,36 +177,41 @@ bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
 # special exceptions to tiling ------------------------------------------------
 
-for_window [app_id="mpv"] floating enable, border normal 2
-for_window [app_id="zenity"] floating enable, border normal 2
-for_window [class="melodyne.exe"] floating enable, border normal 2
-for_window [class="Godot"] floating enable, border normal 2
+for_window [app_id="mpv"] floating enable, border normal 1
+for_window [app_id="zenity"] floating enable, border normal 1
+for_window [class="melodyne.exe"] floating enable, border normal 1
+for_window [class="Godot"] floating enable, border normal 1
 
 # REAPER: float sub-windows, keep main project window tiled
-for_window [class="REAPER"] floating enable, border normal 2
-for_window [class="REAPER" title="- REAPER v[0-9]"] floating disable, border pixel 2
+for_window [class="REAPER"] floating enable, border normal 1
+for_window [class="REAPER" title="- REAPER v[0-9]"] floating disable, border pixel 1
 
 # style: specific to swayfx ---------------------------------------------------
 
 corner_radius 12
 blur enable
-blur_xray disable
-shadows disable
-shadow_blur_radius 8
-shadow_offset 0 5
-layer_effects "wofi" "corner_radius 12"
+blur_xray enable
+shadows enable
+shadow_blur_radius 4
+shadow_color #0000003e
+shadow_offset 0 3
+
+layer_effects "wofi" corner_radius 12; shadows enable;
 
 # style -----------------------------------------------------------------------
+
+# display freq and scaling
+output DP-2 mode 3840x2160@180.063Hz scale 1.68
 
 # none — no border, no title bar
 # normal — border + title bar
 # csd — "client-side decorations": the app draws its own decorations (some GTK apps look better with this, but you lose the title bar)
 # pixel — border only, no title bar (e.g. pixel 2 for a 2px border)
 
-default_border pixel 2
-default_floating_border pixel 2
+default_border pixel 1
+default_floating_border pixel 1
 
-gaps inner 10
+gaps inner 12
 smart_borders on
 focus_follows_mouse yes
 

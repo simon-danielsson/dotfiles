@@ -1,6 +1,11 @@
 {
     "layer": "top",
+    // "height": 50,
     "reload_style_on_change": true,
+    // "margin-left": 10,
+    // "margin-right": 10,
+    // "margin-top": 5,
+    // "margin-bottom": -5,
     "modules-left": ["sway/workspaces", "sway/mode", "sway/window"],
     "modules-center": [],
     "modules-right": [

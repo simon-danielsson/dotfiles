@@ -1,5 +1,53 @@
 * {
-    font-family: 'Maple Mono NF', monospace;
-    padding: 2px;
-    border: none;
+    font-family: Adwaita Sans, sans-serif;
+    font-size: 12px;
+}
+
+#window {
+  background-color: #1c1c1c;
+  font-size: 1rem;
+}
+
+#window #outer-box {
+  border-radius: 12px;
+    border: 1px solid #757575;
+}
+
+#window #outer-box #input {
+  background-color: rgba(255,255,255,0);
+  color: #fafafa;
+  border: none;
+    border-bottom: 1px solid #757575;
+  font-size: 1rem;
+  border-radius: 12px 12px 0 0;
+}
+
+#window #outer-box #scroll {
+  background-color: rgba(255,255,255,0.02);
+}
+
+#window #outer-box #scroll #inner-box {
+ margin-bottom: 1rem;
+}
+
+#window #outer-box #scroll #inner-box #entry {
+  color: #757575;
+  background-color: transparent;
+  padding: 0.6rem 1rem;
+  margin-top: 0.6rem;
+  margin-right: 0.6rem;
+  margin-left: 0.6rem;
+  border-radius: 6px;
+}
+
+#window #outer-box #scroll #inner-box #entry #img {
+  width: 1rem;
+  margin-right: 0.8rem;
+}
+
+#window #outer-box #scroll #inner-box #entry:selected {
+  color: #1a1a1a;
+  background-color: #3a3a3a;
+  font-weight: 800;
+  outline: none;
 }

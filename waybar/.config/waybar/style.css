@@ -6,13 +6,13 @@
 @define-color green   #54be35;
 
 * {
-    font-family: Adwaita Sans, Maple Mono NF, sans-serif, monospace;
+    font-family: Liberation Sans, Maple Mono NF, sans-serif, monospace;
     font-size: 13px;
-    border-radius: 0;
+    /* border-radius: 12px; */
 }
 
 window#waybar {
-    background-color:  @bg;
+    background-color: @bg;
     color: @fg;
 }
 
@@ -21,7 +21,6 @@ window#waybar {
 }
 
 #custom-gelly {
-    background-color: @bg;
     color: @accent;
     padding: 0 10px 0 10px;
     margin-left: 5px;
@@ -29,17 +28,14 @@ window#waybar {
 }
 
 #clock {
-    background-color: @bg;
     color: @accent;
     padding: 0 10px 0 10px;
 }
 
 #custom-protonvpn {
-    background-color: @bg;
     color: @accent;
     padding: 0 10px 0 0px;
     padding-right: 12px;
-    background-color: @bg;
 }
 #custom-protonvpn.connected {
     color: @green;
@@ -58,8 +54,10 @@ window#waybar {
 
 #workspaces button {
     padding: 0;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-left: 4.5px;
+    padding-right: 4.5px;
+    /* border-radius: 9999px; */
+    border-radius: 0px;
     transition: none;
 }
 
@@ -67,14 +65,17 @@ window#waybar {
     padding-left: 0px;
     color: @accent;
 }
+
 #workspaces {
     padding-right: 16px;
 }
 
 #workspaces button.focused, #workspaces button.active {
     background-color: @accent2;
+    color: @bg;
     font-weight: 800;
     color: @fg;
+    /* border: 1px solid @accent; */
 }
 
 #workspaces button.urgent {
