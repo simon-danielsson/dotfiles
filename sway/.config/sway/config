@@ -19,7 +19,6 @@ bindsym Print exec ~/dotfiles/scripts/screenshot.sh
 
 # application launcher
 set $menu pgrep wofi >/dev/null 2>&1 && killall wofi || wofi --show drun
-# set $menu ulauncher-toggle
 
 input type:touchpad {
     natural_scroll disabled
@@ -28,7 +27,6 @@ input type:touchpad {
 input type:keyboard {
     xkb_layout "se"
 }
-
 # bindings --------------------------------------------------------------------
 
 # Start a terminal
@@ -198,10 +196,19 @@ shadow_offset 0 3
 
 layer_effects "wofi" corner_radius 12; shadows enable;
 
-# style -----------------------------------------------------------------------
+# monitors --------------------------------------------------------------------
 
-# display freq and scaling
-output DP-2 mode 3840x2160@180.063Hz scale 1.68
+# display freq and scaling on 4k DP monitor
+# output DP-2 mode 3840x2160@95.033Hz scale 1 scale_filter linear
+# workspace 9: gaming workspace
+# scale it to 1.0 so that games launched there have the correct resolution
+# and move back to 1.5 if leaving workspace 9
+# exec_always ~/dotfiles/sway/.config/sway/gaming-workspace-scaling.sh
+
+# 1080p monitor
+output HDMI-A-1 mode 1920x1080@60Hz scale 1 scale_filter linear
+
+# style -----------------------------------------------------------------------
 
 # none — no border, no title bar
 # normal — border + title bar
