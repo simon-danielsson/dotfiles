@@ -229,24 +229,17 @@ focus_follows_mouse yes
 # @define-color red     #c5577c;
 # @define-color green   #54be35;
 
-# Rose Pine theme
 set $base #1c1c1c
-set $base_transp #1c1c1cd1
-set $surface #1f1d2e
-set $muted #757575
-set $overlay #3a3a3a
-set $text #fafafa
-set $love #eb6f92
-set $rose #ebbcba
-set $iris #c4a7e7
-
+set $base_mid #3a3a3a
+set $fg_muted #757575
+set $fg #fafafa
+set $urgent #c5577c
 set $none #00000000
 
-# class                 border    bg        text      indicator  child_border
-client.unfocused        $base     $base     $text     $rose      $base
-client.focused_inactive $surface  $surface  $text     $surface   $surface
-client.focused          $overlay  $overlay  $text     $muted     $muted
-client.urgent           $love     $love     $base     $love      $love
+# class              border      bg          fg      indicator   child_border
+client.unfocused     $base       $base       $fg     $none       $base
+client.focused       $base_mid   $base_mid   $fg     $fg_muted   $fg_muted
+client.urgent        $urgent     $urgent     $base   $urgent     $urgent
 
 output * bg #2c2c2c solid_color
 
